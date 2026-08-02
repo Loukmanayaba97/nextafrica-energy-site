@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notre Équipe — NextAfrica ENERGY</title>
+  <meta name="description"
+    content="Notre histoire, notre raison d'être, notre vision, notre mission, nos valeurs et notre culture. Découvrez l'ADN de NextAfrica ENERGY.">
+  <!-- Polices de la charte : Montserrat (titres), Open Sans (texte), Roboto (données) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Barre de progression de lecture, remplie via script.js -->
+  <div id="scroll-progress"></div>
+
+  <!-- ======================= EN-TÊTE / NAVIGATION ======================= -->
+  <header id="site-header">
+    <div class="header-inner">
+      <!-- Logo : version ORIGINALE complète (toutes les couleurs de la charte,
+         fond blanc) — demandée par le client plutôt qu'une version monochrome.
+         La span.brand-chip habille ce fond blanc d'un encart arrondi avec
+         ombre légère, pour un bon contraste sur l'en-tête (fond sombre).
+         Le lien renvoie toujours vers l'accueil du site courant. -->
+      <a href="index.html" class="brand"><span class="brand-chip"><img src="assets/logo-transparent.png"
+            alt="NextAfrica ENERGY"></span></a>
+
+      <!-- Sélecteur inter-sites : "Sites du Groupe" — liste les 6 sites,
+         5 encore non développés apparaissent désactivés ("Bientôt disponible") -->
+      <div class="site-switch" id="site-switch">
+        <button class="site-switch-btn" aria-haspopup="true" aria-expanded="false">
+          Sites du Groupe
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div class="site-switch-panel">
+          <div class="site-switch-item active">
+            <div>
+              <p class="name">Le Groupe</p>
+              <p class="desc">Site institutionnel — vous y êtes</p>
+            </div>
+          </div>
+          <a href="mobility/index.html" class="site-switch-item" style="text-decoration:none;">
+            <div>
+              <p class="name">Mobility™</p>
+              <p class="desc">Smart Energy Hubs, recharge, véhicules</p>
+            </div>
+          </a>
+          <a href="infrastructure/index.html" class="site-switch-item" style="text-decoration:none;">
+            <div>
+              <p class="name">Infrastructure™</p>
+              <p class="desc">Production, BESS, micro-réseaux</p>
+            </div>
+          </a>
+          <a href="digital/index.html" class="site-switch-item" style="text-decoration:none;">
+            <div>
+              <p class="name">Digital™</p>
+              <p class="desc">NextAfrica ENERGY OS™, IA, IoT</p>
+            </div>
+          </a>
+          <div class="site-switch-item disabled">
+            <div>
+              <p class="name">Services™</p>
+              <p class="desc">Ingénierie, maintenance, Academy™</p>
+            </div><span class="badge">Bientôt</span>
+          </div>
+          <a href="capital/index.html" class="site-switch-item" style="text-decoration:none;">
+            <div>
+              <p class="name">Capital™</p>
+              <p class="desc">Financement, PPP, finance climatique</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation principale : visible uniquement en desktop (voir CSS) -->
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" data-nav>Accueil</a>
+
+        <div class="nav-item has-mega">
+        <a href="a-propos.html" data-nav>&Agrave; propos</a>
+          <div class="mega-panel">
+            <div class="mega-col-left">
+              <p class="mega-eyebrow">Brand Book</p>
+              <p class="mega-desc">Le manifeste, l'histoire, les valeurs et la feuille de route qui fondent NextAfrica
+                ENERGY.</p>
+              <a class="mega-cta" href="a-propos.html">VOIR &Agrave; PROPOS →</a>
+            </div>
+            <div class="mega-col-right">
+              <p class="mega-sublabel">Accès rapide</p>
+              <a href="a-propos.html#fondateur">Lettre du Fondateur</a>
+              <a href="a-propos.html#valeurs">Nos valeurs</a>
+              <a href="a-propos.html#culture">Notre culture</a>
+              <a href="vision-2050.html">Vision 2050 &amp; feuille de route</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+        <a href="investisseurs.html" data-nav>Investisseurs</a>
+      </nav>
+
+      <!-- Bouton d'appel à l'action, visible uniquement en desktop -->
+      <div class="header-cta"><a href="contact.html" class="btn btn-solar">Nous contacter</a></div>
+
+      <!-- Bouton "burger", visible uniquement en mobile -->
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Panneau de navigation plein écran affiché uniquement sur mobile.
+     Les rubriques à sous-sections deviennent des accordéons (voir §10 de
+     script.js) au lieu de reproduire le méga-menu flottant du desktop. -->
+  <div id="mobile-menu">
+    <nav aria-label="Navigation mobile">
+      <a href="index.html" data-nav>Accueil</a>
+
+      <div class="mobile-nav-item">
+        <div class="mobile-nav-head">&Agrave; propos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6" />
+          </svg></div>
+        <div class="mobile-sublinks">
+          <a href="a-propos.html">Vue d'ensemble</a>
+          <a href="a-propos.html#fondateur">Lettre du Fondateur</a>
+          <a href="a-propos.html#valeurs">Nos valeurs</a>
+          <a href="vision-2050.html">Vision 2050 &amp; feuille de route</a>
+        </div>
+      </div><a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+        <a href="investisseurs.html" data-nav>Investisseurs</a>
+
+      <div class="mobile-nav-item" style="border-top:2px solid rgba(242,140,40,.3); margin-top:8px; padding-top:4px;">
+        <div class="mobile-nav-head">Sites du Groupe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6" />
+          </svg></div>
+        <div class="mobile-sublinks">
+          <a href="index.html">Le Groupe (site actuel)</a>
+          <a href="mobility/index.html">Mobility™</a>
+          <a href="infrastructure/index.html">Infrastructure™ — bientôt disponible</a>
+          <a href="digital/index.html">Digital™ — bientôt disponible</a>
+          <a href="#" style="opacity:.5;">Services™ — bientôt disponible</a>
+          <a href="capital/index.html">Capital™ — bientôt disponible</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+    <main>
+    <section class="page-hero short" style="background-image:url(''https://images.pexels.com/photos/3184436/pexels-photo-3184436.jpeg?auto=compress&cs=tinysrgb&w=1920'');">
+      <div class="container hero-content">
+        <div class="hero-textbox reveal">
+          <p class="crumb">Notre &Eacute;quipe</p>
+          <h1 style="margin-top:10px;">Les talents qui donnent vie &agrave; notre vision.</h1>
+          <p class="lead">Une &eacute;quipe africaine, pluridisciplinaire et engag&eacute;e pour concevoir, d&eacute;ployer et op&eacute;rer les solutions &eacute;nerg&eacute;tiques de demain.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container grid grid-2" style="align-items:center; gap:56px;">
+        <div class="reveal">
+          <div class="section-kicker"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Une &eacute;quipe au service du continent</span></div>
+          <h2 class="section-title">Des expertises compl&eacute;mentaires, une m&ecirc;me exigence.</h2>
+          <p class="text-graphite" style="margin-top:18px; font-size:1.02rem; line-height:1.75;">Notre organisation r&eacute;unit les comp&eacute;tences n&eacute;cessaires pour transformer une vision &eacute;nerg&eacute;tique en projets concrets : strat&eacute;gie, infrastructures, mobilit&eacute;, digital, financement, exploitation et partenariats.</p>
+          <p class="text-graphite" style="margin-top:14px; font-size:1.02rem; line-height:1.75;">Chaque &eacute;quipe travaille au plus pr&egrave;s des r&eacute;alit&eacute;s locales, avec une ambition panafricaine et une culture de responsabilit&eacute;.</p>
+        </div>
+        <div class="photo-card reveal" style="background-image:url(''https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1400'');">
+          <div class="label"><p class="eyebrow">Collaboration</p><h3>Construire ensemble, apprendre ensemble.</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-paper-soft" id="fondateur-equipe">
+      <div class="container">
+        <div class="section-kicker reveal"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Direction</span></div>
+        <h2 class="section-title reveal" style="max-width:720px;">Une direction proche du terrain et tournée vers l&apos;impact.</h2>
+        <div class="grid grid-2" style="margin-top:42px; gap:28px; align-items:stretch;">
+          <article class="card reveal">
+            <div style="display:flex; align-items:center; gap:18px;">
+              <div style="width:76px; height:76px; border-radius:50%; padding:3px; background:linear-gradient(135deg, var(--horizon), var(--emerald)); flex-shrink:0;"><img src="assets/founder-samba-sidibe.jpg" alt="Dr. Samba Sidibe, Fondateur de NextAfrica ENERGY Group" style="width:100%; height:100%; border-radius:50%; object-fit:cover; display:block;"></div>
+              <div><p class="num">Fondateur</p><h3 style="margin-top:4px;">Dr. Samba Sidibe</h3></div>
+            </div>
+            <p style="margin-top:22px;">Le fondateur porte la vision du Groupe et son ambition de b&acirc;tir une plateforme africaine int&eacute;gr&eacute;e d&apos;infrastructures &eacute;nerg&eacute;tiques intelligentes.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M4 12h16M12 3c2.5 2.5 4 5.7 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.7-4-9s1.5-6.5 4-9Z"/></svg></div>
+            <p class="num">Organisation</p><h3>Une &eacute;quipe qui grandit avec les projets</h3>
+            <p>Les responsables de plateformes, experts techniques, op&eacute;rateurs et partenaires se rassemblent autour d&apos;objectifs communs et de standards d&apos;ex&eacute;cution exigeants.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-ink" id="expertises">
+      <div class="container">
+        <div class="section-kicker reveal"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow" style="color:var(--solar-light);">Nos expertises</span></div>
+        <h2 class="section-title reveal" style="color:#fff; max-width:720px;">Les fonctions qui font avancer NextAfrica ENERGY.</h2>
+        <div class="grid grid-3" style="margin-top:44px;">
+          <div class="dark-card reveal"><div class="icon-badge"><span style="font-size:1.4rem;">01</span></div><h3>Strat&eacute;gie &amp; direction</h3><p>Vision, pilotage, partenariats institutionnels et d&eacute;ploiement panafricain.</p></div>
+          <div class="dark-card reveal"><div class="icon-badge"><span style="font-size:1.4rem;">02</span></div><h3>Ing&eacute;nierie &amp; op&eacute;rations</h3><p>Conception, construction, exploitation, maintenance et s&eacute;curit&eacute; des actifs.</p></div>
+          <div class="dark-card reveal"><div class="icon-badge"><span style="font-size:1.4rem;">03</span></div><h3>Digital &amp; innovation</h3><p>Donn&eacute;es, supervision, intelligence artificielle et outils au service du terrain.</p></div>
+          <div class="dark-card reveal"><div class="icon-badge"><span style="font-size:1.4rem;">04</span></div><h3>Mobilit&eacute; &amp; services</h3><p>Solutions de mobilit&eacute; &eacute;lectrique, services aux clients et exp&eacute;rience utilisateur.</p></div>
+          <div class="dark-card reveal"><div class="icon-badge"><span style="font-size:1.4rem;">05</span></div><h3>Capital &amp; finance</h3><p>Structuration financi&egrave;re, mobilisation des capitaux et finance climatique.</p></div>
+          <div class="dark-card reveal"><div class="icon-badge"><span style="font-size:1.4rem;">06</span></div><h3>Talents &amp; partenariats</h3><p>Formation, transmission des comp&eacute;tences et coop&eacute;rations durables.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="culture-equipe">
+      <div class="container grid grid-2" style="align-items:center; gap:56px;">
+        <div class="reveal"><div class="section-kicker"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Notre culture d&apos;&eacute;quipe</span></div><h2 class="section-title">Exigence, collaboration et responsabilit&eacute;.</h2><p class="text-graphite" style="margin-top:18px; font-size:1.02rem; line-height:1.75;">Nous favorisons une organisation apprenante, l&apos;esprit entrepreneurial, l&apos;innovation collaborative, la diversit&eacute; des talents et le respect des personnes.</p><p class="text-graphite" style="margin-top:14px; font-size:1.02rem; line-height:1.75;">La s&eacute;curit&eacute;, l&apos;int&eacute;grit&eacute; et l&apos;excellence op&eacute;rationnelle guident notre mani&egrave;re de travailler.</p></div>
+        <div class="card reveal" style="background:var(--surface-dark); border:none;"><p class="eyebrow" style="color:var(--solar-light);">Rejoindre l&apos;aventure</p><h3 style="color:#fff; margin-top:14px;">Construire l&apos;&eacute;nergie de demain avec nous.</h3><p style="color:rgba(255,255,255,.68); margin-top:12px;">Partenaires, experts et talents africains : &eacute;changeons sur les possibilit&eacute;s de contribuer &agrave; cette ambition.</p><a href="contact.html" class="btn btn-solar" style="margin-top:24px;">Nous contacter</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ PIED DE PAGE ============================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Colonne 1 : logo (même chip blanche + logo original qu'en en-tête,
+           pour une identité de marque strictement identique partout) + baseline -->
+        <div>
+          <div class="brand" style="margin-bottom:16px;"><span class="brand-chip"><img src="assets/logo-transparent.png"
+                alt="NextAfrica ENERGY" style="height:44px;"></span></div>
+          <p style="max-width:280px; font-size:.9rem; line-height:1.6;">Building Africa's Intelligent Energy Future — la
+            première plateforme africaine intégrée d'infrastructures énergétiques intelligentes.</p>
+        </div>
+        <!-- Colonne 2 : liens "Groupe" -->
+        <div>
+          <p class="footer-heading">Groupe</p>
+          <a href="a-propos.html" class="footer-link">Notre histoire</a>
+          <a href="vision-2050.html" class="footer-link">Vision 2050</a>
+          <a href="contact.html" class="footer-link">Carrières</a>
+        </div>
+        <!-- Colonne 3 : liens "Écosystème" -->
+        <div>
+          <p class="footer-heading">Écosystème</p>
+          <a href="groupe.html" class="footer-link">Les 5 plateformes</a>
+          <a href="hubs.html" class="footer-link">Smart Energy Hubs™</a>
+          <a href="investisseurs.html" class="footer-link">Investisseurs</a>
+        </div>
+        <!-- Colonne 4 : liens "Contact" -->
+        <div>
+          <p class="footer-heading">Contact</p>
+          <a href="contact.html" class="footer-link">Nous écrire</a>
+          <div style="display:flex; gap:10px; margin-top:14px;">
+            <a href="#" aria-label="LinkedIn"
+              style="width:36px; height:36px; border-radius:50%; background:rgba(15,111,176,.18); display:grid; place-items:center; transition:background-color .2s ease;"
+              onmouseover="this.style.background='rgba(242,140,40,.25)'"
+              onmouseout="this.style.background='rgba(15,111,176,.18)'">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color:#fff;">
+                <path
+                  d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="X (Twitter)"
+              style="width:36px; height:36px; border-radius:50%; background:rgba(15,111,176,.18); display:grid; place-items:center; transition:background-color .2s ease;"
+              onmouseover="this.style.background='rgba(242,140,40,.25)'"
+              onmouseout="this.style.background='rgba(15,111,176,.18)'">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#fff;">
+                <path
+                  d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.6L4.5 22H1.4l8.1-9.3L1 2h7.1l4.9 6.1L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Bas de pied de page : mentions légales + année générée par script.js -->
+      <div class="footer-bottom">
+        <p>© <span data-year></span> NextAfrica ENERGY Group. Tous droits réservés.</p>
+        <div style="display:flex; gap:24px;">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script partagé : header au scroll, menu mobile, animations, formulaire -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+

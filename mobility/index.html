@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextAfrica ENERGY Mobility™ — Mobilité électrique en Afrique</title>
+<meta name="description" content="Smart Energy Hubs™, recharge, Battery Swapping et véhicules électriques : l'écosystème de mobilité électrique de NextAfrica ENERGY.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Barre de progression de lecture, remplie via script.js -->
+<div id="scroll-progress"></div>
+
+<!-- ======================= EN-TÊTE / NAVIGATION ======================= -->
+<header id="site-header">
+  <div class="header-inner">
+    <!-- Logo : version ORIGINALE complète (toutes les couleurs de la charte,
+         fond blanc), habillée d'une chip blanche arrondie — identique au
+         site institutionnel pour une cohérence de marque totale. -->
+    <a href="index.html" class="brand"><span class="brand-chip"><img src="assets/logo-original.png" alt="NextAfrica ENERGY"></span></a>
+
+    <!-- Sélecteur inter-sites : ici c'est "Mobility™" qui est actif, et
+         "Le Groupe" qui redevient un lien cliquable vers le site
+         institutionnel (contrairement au site institutionnel où c'est
+         l'inverse). Les 4 autres plateformes restent "Bientôt disponible". -->
+    <div class="site-switch" id="site-switch">
+      <button class="site-switch-btn" aria-haspopup="true" aria-expanded="false">
+        Sites du Groupe
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="site-switch-panel">
+        <a href="../index.html" class="site-switch-item" style="text-decoration:none;">
+          <div><p class="name">Notre Équipe</p><p class="desc">Site institutionnel du Groupe</p></div>
+        </a>
+        <div class="site-switch-item active">
+          <div><p class="name">Mobility™</p><p class="desc">Smart Energy Hubs, recharge, véhicules — vous y êtes</p></div>
+        </div>
+        <div class="site-switch-item disabled"><div><p class="name">Infrastructure™</p><p class="desc">Production, BESS, micro-réseaux</p></div><span class="badge">Bientôt</span></div>
+        <div class="site-switch-item disabled"><div><p class="name">Digital™</p><p class="desc">NextAfrica ENERGY OS™, IA, IoT</p></div><span class="badge">Bientôt</span></div>
+        <div class="site-switch-item disabled"><div><p class="name">Services™</p><p class="desc">Ingénierie, maintenance, Academy™</p></div><span class="badge">Bientôt</span></div>
+        <a href="../capital/index.html" class="site-switch-item" style="text-decoration:none;"><div><p class="name">Capital™</p><p class="desc">Financement, PPP, finance climatique</p></div></a>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="index.html" data-nav>Accueil</a>
+
+      <div class="nav-item has-mega">
+        <a href="hubs.html" data-nav>Smart Hubs™</a>
+        <div class="mega-panel">
+          <div class="mega-col-left">
+            <p class="mega-eyebrow">Le cœur opérationnel</p>
+            <p class="mega-desc">Des centres énergétiques intelligents : production, stockage, recharge et Battery Swapping réunis.</p>
+            <a class="mega-cta" href="hubs.html">VOIR LES HUBS →</a>
+          </div>
+          <div class="mega-col-right">
+            <p class="mega-sublabel">Accès rapide</p>
+            <a href="hubs.html#emplacements">Emplacements prévus</a>
+            <a href="hubs.html#fonctions">Fonctions du Hub</a>
+            <a href="recharge.html#tarifs">Recharge &amp; tarifs</a>
+            <a href="recharge.html#swapping">Battery Swapping</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item has-mega">
+        <a href="vehicules.html" data-nav>Véhicules</a>
+        <div class="mega-panel">
+          <div class="mega-col-left">
+            <p class="mega-eyebrow">Mobilité électrique</p>
+            <p class="mega-desc">Voitures, motos, tricycles et solutions pour flottes professionnelles.</p>
+            <a class="mega-cta" href="vehicules.html">VOIR LE CATALOGUE →</a>
+          </div>
+          <div class="mega-col-right">
+            <p class="mega-sublabel">Accès rapide</p>
+            <a href="vehicules.html#catalogue">Catalogue indicatif</a>
+            <a href="flottes.html">Flottes professionnelles</a>
+            <a href="app.html">Application mobile</a>
+          </div>
+        </div>
+      </div>
+
+    </nav>
+
+    <div class="header-cta"><a href="contact.html" class="btn btn-solar">Nous contacter</a></div>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="mobile-menu">
+  <nav aria-label="Navigation mobile">
+    <a href="index.html" data-nav>Accueil</a>
+
+    <div class="mobile-nav-item">
+      <div class="mobile-nav-head">Smart Hubs™ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+      <div class="mobile-sublinks">
+        <a href="hubs.html">Vue d'ensemble</a>
+        <a href="hubs.html#emplacements">Emplacements prévus</a>
+        <a href="recharge.html#tarifs">Recharge &amp; tarifs</a>
+        <a href="recharge.html#swapping">Battery Swapping</a>
+      </div>
+    </div>
+
+    <div class="mobile-nav-item">
+      <div class="mobile-nav-head">Véhicules <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+      <div class="mobile-sublinks">
+        <a href="vehicules.html">Catalogue indicatif</a>
+        <a href="flottes.html">Flottes professionnelles</a>
+        <a href="app.html">Application mobile</a>
+      </div>
+    </div>
+
+
+    <div class="mobile-nav-item" style="border-top:2px solid rgba(242,140,40,.3); margin-top:8px; padding-top:4px;">
+      <div class="mobile-nav-head">Sites du Groupe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+      <div class="mobile-sublinks">
+        <a href="https://nextafricaenergy.com/index.html">Notre Équipe (site institutionnel)</a>
+        <a href="../infrastructure/index.html">Infrastructure™ — bientôt disponible</a>
+          <a href="../digital/index.html">Digital™</a>
+        <a href="#" style="opacity:.5;">Services™ — bientôt disponible</a>
+        <a href="../capital/index.html">Capital™ — bientôt disponible</a>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<main>
+
+  <!-- ============================== HERO ============================== -->
+  <section class="page-hero" style="background-image:url('https://images.pexels.com/photos/5864153/pexels-photo-5864153.jpeg?auto=compress&cs=tinysrgb&w=1920');">
+    <div class="container hero-content">
+      <div class="hero-textbox reveal">
+        <div class="tri-bar lg" style="margin-bottom:22px;"><span></span><span></span><span></span></div>
+        <p class="eyebrow" style="color:var(--solar-light);">NextAfrica ENERGY Mobility™</p>
+        <h1 style="margin-top:14px;">Accélérer la mobilité électrique en Afrique.</h1>
+        <p class="lead">Smart Energy Hubs™, recharge, Battery Swapping, véhicules électriques — un écosystème complet pour rouler autrement, du particulier à la flotte professionnelle.</p>
+        <div style="margin-top:28px; display:flex; flex-wrap:wrap; gap:14px;">
+          <a href="hubs.html" class="btn btn-solar">Découvrir les Smart Hubs™</a>
+          <a href="vehicules.html" class="btn btn-ghost">Voir les véhicules →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BANDEAU DE STATUT ========================= -->
+  <section class="section-pad-sm">
+    <div class="container">
+      <div class="status-banner reveal">
+        <span class="status-dot"></span>
+        <p><strong>Plateforme en cours de développement.</strong> Les informations de cette page (tarifs, modèles, emplacements) sont fournies à titre indicatif — le lancement commercial est prévu en Phase I de notre feuille de route (2027-2030).</p>
+        <a href="https://nextafricaenergy.com/vision-2050.html#court-terme">Voir la feuille de route →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== VISION ============================= -->
+  <!-- Source : Brand Book §15.2 + Mémorandum d'Investissement, Chapitre 13 -->
+  <section class="section-pad bg-paper-soft">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:center;">
+        <div class="reveal">
+          <div class="section-kicker"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Notre mission</span></div>
+          <h2 class="section-title">Un écosystème complet de mobilité électrique.</h2>
+          <p class="text-graphite" style="margin-top:20px; font-size:1.05rem; line-height:1.75;">NextAfrica ENERGY Mobility™ accompagne le développement de la mobilité électrique en Afrique : véhicules électriques, bornes de recharge, Battery Swapping, gestion de flottes professionnelles et solutions de leasing — du particulier à l'entreprise.</p>
+          <a href="flottes.html" class="btn btn-outline-ink" style="margin-top:28px;">Solutions pour entreprises</a>
+        </div>
+        <div class="photo-card reveal" style="background-image:url('https://images.pexels.com/photos/9800000/pexels-photo-9800000.jpeg?auto=compress&cs=tinysrgb&w=1200');">
+          <div class="label"><p class="eyebrow">Smart Energy Hub™</p><h3>Recharge et alimentation intelligente</h3></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ COMMENT ÇA MARCHE ======================= -->
+  <!-- Schéma du flux complet de l'écosystème Mobility™, de la production
+       d'énergie jusqu'au trajet du client — reprend la logique du schéma
+       conceptuel du site institutionnel, adaptée à Mobility™. -->
+  <section class="section-pad bg-ink">
+    <div class="container">
+      <div class="section-kicker reveal"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow" style="color:var(--solar-light);">Comment ça marche</span></div>
+      <h2 class="section-title reveal" style="color:#fff; max-width:600px;">De l'énergie à la route, en quatre étapes.</h2>
+
+      <div class="reveal" style="margin-top:44px; display:flex; flex-direction:column; align-items:center; max-width:820px; margin-left:auto; margin-right:auto;">
+        <div class="dark-card" style="width:100%; text-align:center;"><h3>1. Produire l'énergie</h3><p style="margin-top:6px;">Production locale d'énergie propre au sein du Smart Energy Hub™.</p></div>
+        <div style="width:2px; height:32px; background:var(--solar);"></div>
+        <div class="dark-card" style="width:100%; text-align:center;"><h3>2. Stocker l'énergie</h3><p style="margin-top:6px;">Stockage en batteries (BESS) pour une disponibilité continue, jour et nuit.</p></div>
+        <div style="width:2px; height:32px; background:var(--solar);"></div>
+        <div class="dark-card" style="width:100%; text-align:center; background:var(--horizon); border-color:var(--horizon);"><h3 style="color:#fff;">3. Recharger ou échanger</h3><p style="margin-top:6px; color:rgba(255,255,255,.85);">Recharge rapide, ultra-rapide, ou Battery Swapping en quelques minutes.</p></div>
+        <div style="width:2px; height:32px; background:var(--solar);"></div>
+        <div class="dark-card" style="width:100%; text-align:center;"><h3>4. Rouler l'esprit tranquille</h3><p style="margin-top:6px;">Suivi en temps réel via NextAfrica ENERGY App™, jusqu'au prochain passage au Hub.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= IMPACT ENVIRONNEMENTAL ===================== -->
+  <!-- Chiffres présentés comme des ambitions liées à la Vision 2050 du
+       Groupe (Brand Book, Partie VI), pas comme des mesures déjà réalisées. -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:center;">
+        <div class="reveal">
+          <div class="section-kicker"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Notre impact visé</span></div>
+          <h2 class="section-title">Une mobilité alignée sur la transition énergétique de l'Afrique.</h2>
+          <p class="text-graphite" style="margin-top:18px; font-size:1.02rem; line-height:1.75;">Chaque trajet électrifié réduit la dépendance aux carburants fossiles et les émissions locales de gaz à effet de serre — un objectif au cœur de la Vision 2050 du Groupe.</p>
+        </div>
+        <div class="grid grid-2" style="gap:20px;">
+          <div class="value-pill"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></div><h4>Émissions réduites</h4><p>Zéro émission directe à l'usage pour chaque véhicule électrifié.</p></div>
+          <div class="value-pill"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 9.5c0-1.4 1.3-2.5 3-2.5s3 .9 3 2-1 1.7-3 2-3 1-3 2 1.3 2 3 2 3-1.1 3-2.5"/></svg></div><h4>Économie locale</h4><p>Réduction de la facture énergétique des ménages et entreprises.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 4 PILIERS ============================= -->
+  <section class="section-pad bg-ink">
+    <div class="container">
+      <div class="section-kicker reveal"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow" style="color:var(--solar-light);">Ce que nous proposons</span></div>
+      <h2 class="section-title reveal" style="color:#fff; max-width:640px;">Quatre piliers, un seul écosystème.</h2>
+
+      <div class="grid grid-4" style="margin-top:44px;">
+        <div class="dark-card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3 3 5v16l6-2 6 2 6-2V3l-6 2-6-2Z"/><path d="M9 3v16M15 5v16"/></svg></div><h3>Smart Energy Hubs™</h3><p>Centres énergétiques intelligents : production, stockage, recharge, swapping.</p><a href="hubs.html" class="split-link" style="margin-top:12px; color:var(--solar-light);">En savoir plus →</a></div>
+        <div class="dark-card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v5M15 2v5M7 7h10v4a5 5 0 0 1-10 0V7Z"/><path d="M12 16v6"/></svg></div><h3>Recharge &amp; Swapping</h3><p>Recharge rapide/ultra-rapide et remplacement de batterie instantané.</p><a href="recharge.html" class="split-link" style="margin-top:12px; color:var(--solar-light);">En savoir plus →</a></div>
+        <div class="dark-card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16V11l2-5h12l2 5v5"/><path d="M4 16h16"/><circle cx="7.5" cy="16.5" r="1.6"/><circle cx="16.5" cy="16.5" r="1.6"/></svg></div><h3>Véhicules électriques</h3><p>Voitures, motos, tricycles et utilitaires électriques.</p><a href="vehicules.html" class="split-link" style="margin-top:12px; color:var(--solar-light);">En savoir plus →</a></div>
+        <div class="dark-card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 3-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2c2.7.4 5 2.5 5 5.8"/></svg></div><h3>Flottes professionnelles</h3><p>Gestion de flotte, leasing, financement pour entreprises.</p><a href="flottes.html" class="split-link" style="margin-top:12px; color:var(--solar-light);">En savoir plus →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POURQUOI NEXTAFRICA MOBILITY™ ================= -->
+  <section class="section-pad bg-paper-soft">
+    <div class="container">
+      <div class="section-kicker reveal"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Pourquoi nous choisir</span></div>
+      <h2 class="section-title reveal" style="max-width:640px;">Des avantages concrets, pensés pour l'Afrique.</h2>
+
+      <div class="grid grid-4" style="margin-top:44px;">
+        <div class="card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 9.5c0-1.4 1.3-2.5 3-2.5s3 .9 3 2-1 1.7-3 2-3 1-3 2 1.3 2 3 2 3-1.1 3-2.5"/></svg></div><h3>Coût d'usage réduit</h3><p>Un coût au kilomètre nettement inférieur à un véhicule thermique équivalent.</p></div>
+        <div class="card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3 3 5v16l6-2 6 2 6-2V3l-6 2-6-2Z"/><path d="M9 3v16M15 5v16"/></svg></div><h3>Réseau de proximité</h3><p>Des Smart Energy Hubs™ implantés au cœur des villes et zones à forte activité.</p></div>
+        <div class="card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2-2 2.4-2.4Z"/></svg></div><h3>Entretien simplifié</h3><p>Moins de pièces mécaniques, moins de pannes, une maintenance facilitée.</p></div>
+        <div class="card reveal"><div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></div><h3>Impact environnemental</h3><p>Une mobilité plus propre, alignée sur la transition énergétique du Groupe.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== APP ================================= -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="split-feature">
+        <div class="reveal"><div class="split-img" style="background-image:url('https://images.pexels.com/photos/215367/pexels-photo-215367.jpeg?auto=compress&cs=tinysrgb&w=1200');"></div></div>
+        <div class="reveal">
+          <div class="section-kicker"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">NextAfrica ENERGY App™</span></div>
+          <h3>Toute la mobilité électrique dans votre poche.</h3>
+          <p>Localisez un Smart Energy Hub™, réservez une recharge, suivez votre consommation et payez directement depuis l'application — connectée en temps réel à NextAfrica ENERGY OS™.</p>
+          <a href="app.html" class="split-link">Découvrir l'application <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CTA FINAL ============================= -->
+  <section class="section-pad-sm bg-ink" style="text-align:center;">
+    <div class="container">
+      <h2 class="section-title reveal" style="color:#fff;">Une question sur nos futures solutions de mobilité ?</h2>
+      <p class="reveal" style="margin-top:14px; color:rgba(255,255,255,.6); font-size:1.05rem;">Particuliers, entreprises, partenaires : contactez-nous.</p>
+      <a href="contact.html" class="btn btn-solar reveal" style="margin-top:28px;">Nous contacter</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ PIED DE PAGE ============================ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <!-- Colonne 1 : logo (même chip blanche + logo original qu'en en-tête,
+             pour une identité de marque strictement identique partout) + baseline -->
+        <div class="brand" style="margin-bottom:16px;"><span class="brand-chip"><img src="assets/logo-original.png" alt="NextAfrica ENERGY" style="height:44px;"></span></div>
+        <p style="max-width:280px; font-size:.9rem; line-height:1.6;">NextAfrica ENERGY Mobility™ — accélérer la mobilité électrique en Afrique. Une plateforme du Groupe NextAfrica ENERGY.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Mobility™</p>
+        <a href="hubs.html" class="footer-link">Smart Energy Hubs™</a>
+        <a href="recharge.html" class="footer-link">Recharge &amp; Swapping</a>
+        <a href="vehicules.html" class="footer-link">Véhicules électriques</a>
+      </div>
+      <div>
+        <p class="footer-heading">Entreprises</p>
+        <a href="flottes.html" class="footer-link">Flottes professionnelles</a>
+        <a href="app.html" class="footer-link">Application mobile</a>
+        <a href="contact.html" class="footer-link">Assistance</a>
+      </div>
+      <div>
+        <p class="footer-heading">Le Groupe</p>
+        <a href="https://nextafricaenergy.com/index.html" class="footer-link">Site institutionnel</a>
+        <a href="https://nextafricaenergy.com/vision-2050.html" class="footer-link">Vision 2050</a>
+        <a href="https://nextafricaenergy.com/investisseurs.html" class="footer-link">Investisseurs</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year></span> NextAfrica ENERGY Group. Tous droits réservés.</p>
+      <div style="display:flex; gap:24px;">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

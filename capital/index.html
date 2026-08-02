@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital™ — NextAfrica ENERGY</title>
+<meta name="description" content="NextAfrica ENERGY Capital™ structure les financements qui transforment les infrastructures énergétiques africaines en actifs durables, performants et accessibles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =============================================================================
+     NEXTAFRICA ENERGY CAPITAL™ — Refonte
+     -----------------------------------------------------------------------------
+     Corrections apportées à la version d'origine :
+       - .hero-actions ajouté (les boutons du hero n'avaient pas leur classe)
+       - Visuel du hero reconstruit avec la structure .visual-top/.chart/.visual-bottom
+         attendue par le CSS (courbe de croissance + dégradé SVG fonctionnel)
+       - .rings ajouté sur les 3 pastilles de la section Impact (CSS déjà prêt,
+         classe manquante dans le HTML d'origine)
+       - Nouvelle section "field-notes" (galerie photo) : le CSS l'anticipait
+         déjà, elle était absente du HTML — ajoutée avec 3 photographies
+       - Contenu enrichi avec le Mémorandum d'Investissement (§13.7) :
+         partenaires financiers, objectifs stratégiques complets
+     Toutes les photographies sont hébergées en ligne (Unsplash, licence
+     libre de droits) : le sandbox ne permet pas de télécharger des binaires
+     image vers /assets, donc les visuels sont chargés depuis leur CDN
+     d'origine plutôt que copiés localement. Seuls le logo et les fichiers
+     de marque sont des assets locaux.
+============================================================================== -->
+
+<header id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark"><img src="assets/logo-original.png" alt="NextAfrica ENERGY"></span>
+      <span class="brand-divider"></span>
+      <span class="brand-label">CAPITAL<small>™</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#mandate">Mandat</a>
+      <a href="#thesis">Thèse</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#platforms">Écosystème</a>
+      <a href="#process">Méthode</a>
+      <a href="#partners">Partenaires</a>
+      <a href="#impact">Impact</a>
+    </nav>
+    <a class="group-link" href="../index.html">Sites du Groupe ↗</a>
+    <a class="nav-cta" href="../contact.html">Parler à l'équipe ↗</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="#mandate">Mandat</a>
+    <a href="#thesis">Notre thèse</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#platforms">Écosystème</a>
+    <a href="#process">Notre méthode</a>
+    <a href="#partners">Partenaires</a>
+    <a href="#impact">Impact</a>
+    <a class="mobile-cta" href="../contact.html">Parler à l'équipe ↗</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ================================ HERO ================================ -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <span class="orbit orbit-a"></span>
+    <span class="orbit orbit-b"></span>
+    <div class="container hero-layout">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">✦ NEXTAFRICA ENERGY CAPITAL™</p>
+        <h1>Le capital qui donne de la <em>puissance</em> aux idées.</h1>
+        <p>Nous structurons les financements qui transforment les infrastructures énergétiques africaines en actifs durables, performants et accessibles.</p>
+        <div class="hero-actions">
+          <a class="button gold" href="#solutions">Découvrir notre approche ↓</a>
+          <a class="text-link" href="#process">Comment ça marche →</a>
+        </div>
+      </div>
+
+      <!-- Visuel : courbe de croissance sur photo (dégradé SVG réel, defs incluses) -->
+      <div class="capital-visual reveal">
+        <div class="visual-top"><span><i></i>Capital / 01 — Long-term value</span><span>2024 → 2030</span></div>
+        <div class="chart">
+          <svg viewBox="0 0 520 300" preserveAspectRatio="none" aria-label="Courbe de croissance">
+            <defs>
+              <linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F28C28" stop-opacity=".38"/>
+                <stop offset="100%" stop-color="#F28C28" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path class="area" d="M24 270 C90 255 110 220 165 232 S225 180 275 198 S338 130 380 148 S440 80 496 28 V270Z"/>
+            <path class="line" d="M24 270 C90 255 110 220 165 232 S225 180 275 198 S338 130 380 148 S440 80 496 28"/>
+            <circle cx="496" cy="28" r="6"/>
+          </svg>
+        </div>
+        <div class="visual-bottom">
+          <span>Infrastructure™</span><span>Mobility™</span><span>Digital™</span><span>Services™</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================ MANDAT ================================
+       Repositionné juste après le hero : le mandat (mission + objectifs)
+       établit qui nous sommes avant "Notre thèse" (pourquoi investir). -->
+  <section class="mandate" id="mandate">
+    <div class="container">
+      <p class="eyebrow gold">✦ MANDAT CAPITAL™</p>
+      <div class="mandate-grid">
+        <h2>Financer. Dé-risquer.<br>Faire durer.</h2>
+        <div>
+          <p>NextAfrica ENERGY Capital™ constitue le pôle financier du Groupe. Sa mission : structurer les investissements, mobiliser les capitaux et développer des solutions innovantes de financement — infrastructures, entreprises, finance climatique, obligations vertes, crédits carbone éligibles et mécanismes innovants.</p>
+          <p>Notre promesse aux investisseurs : une collaboration transparente, une discipline d'exécution et une performance durable.</p>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:70px; display:grid; grid-template-columns:repeat(4,1fr); gap:16px;">
+        <div class="card" style="min-height:auto; background:#fff; border-color:var(--line); padding:24px 22px;">
+          <small style="color:var(--gold); font:600 11px var(--font-head); letter-spacing:.08em;">OBJECTIF 01</small>
+          <h3 style="font-size:1.15rem; margin-top:12px;">Réduire le coût du capital</h3>
+        </div>
+        <div class="card" style="min-height:auto; background:#fff; border-color:var(--line); padding:24px 22px;">
+          <small style="color:var(--gold); font:600 11px var(--font-head); letter-spacing:.08em;">OBJECTIF 02</small>
+          <h3 style="font-size:1.15rem; margin-top:12px;">Diversifier les sources de financement</h3>
+        </div>
+        <div class="card" style="min-height:auto; background:#fff; border-color:var(--line); padding:24px 22px;">
+          <small style="color:var(--gold); font:600 11px var(--font-head); letter-spacing:.08em;">OBJECTIF 03</small>
+          <h3 style="font-size:1.15rem; margin-top:12px;">Optimiser la structure financière du Groupe</h3>
+        </div>
+        <div class="card" style="min-height:auto; background:#fff; border-color:var(--line); padding:24px 22px;">
+          <small style="color:var(--gold); font:600 11px var(--font-head); letter-spacing:.08em;">OBJECTIF 04</small>
+          <h3 style="font-size:1.15rem; margin-top:12px;">Faciliter l'accès aux infrastructures pour les clients</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================ THÈSE ================================ -->
+  <section class="section" id="thesis">
+    <div class="container two-col">
+      <div class="reveal">
+        <p class="eyebrow gold">✦ NOTRE THÈSE</p>
+        <h2>Un déficit d'infrastructure. Une fenêtre d'opportunité.</h2>
+      </div>
+      <div class="reveal">
+        <p class="large-copy">L'Afrique a besoin d'une énergie plus fiable, plus propre et plus accessible. Nous investissons dans les plateformes capables de répondre à cette demande structurelle — avec une exécution locale et une vision de long terme.</p>
+        <div class="stats">
+          <span><b>01</b>Un marché<br>structurel</span>
+          <span><b>02</b>Des revenus<br>diversifiés</span>
+          <span><b>03</b>Un impact<br>mesurable</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SOLUTIONS ============================== -->
+  <section class="section dark" id="solutions">
+    <div class="container">
+      <p class="eyebrow gold">✦ SOLUTIONS DE FINANCEMENT</p>
+      <div class="section-head">
+        <h2>Du premier ticket<br>à l'échelle panafricaine.</h2>
+        <p>Capital connecte les projets, les partenaires et les capitaux au sein d'une architecture pensée pour grandir.</p>
+      </div>
+      <div class="cards">
+        <article class="card featured reveal">
+          <small>01 / 03</small><b>↗</b>
+          <h3>Financement<br>de projets</h3>
+          <p>Structuration financière de centrales, Smart Energy Hubs™ et infrastructures de stockage avec des partenaires industriels et institutionnels.</p>
+          <a href="#process">Explorer →</a>
+        </article>
+        <article class="card reveal">
+          <small>02 / 03</small><b>◌</b>
+          <h3>Leasing &<br>asset finance</h3>
+          <p>Leasing, location de batteries et financement de véhicules électriques : des modèles souples pour rendre les équipements accessibles.</p>
+          <a href="#process">Explorer →</a>
+        </article>
+        <article class="card reveal">
+          <small>03 / 03</small><b>✦</b>
+          <h3>Finance climat<br>& PPP</h3>
+          <p>Partenariats public-privé, obligations vertes, fonds d'infrastructure et marchés carbone pour accélérer la résilience énergétique.</p>
+          <a href="#process">Explorer →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ÉCOSYSTÈME FINANCÉ ========================= -->
+  <section class="section" id="platforms">
+    <div class="container">
+      <p class="eyebrow">✦ L'ÉCOSYSTÈME FINANCÉ</p>
+      <div class="section-head">
+        <h2>Chaque plateforme<br>renforce les autres.</h2>
+        <p>Un projet peut être financé, construit, digitalisé et opéré dans un même écosystème.</p>
+      </div>
+      <div class="platforms">
+        <a href="../infrastructure/index.html"><span>01</span><h3>Infrastructure™</h3><p>Production, stockage, réseaux intelligents</p><b>↗</b></a>
+        <a href="../mobility/index.html"><span>02</span><h3>Mobility™</h3><p>Véhicules électriques, recharge, flottes</p><b>↗</b></a>
+        <a href="../digital/index.html"><span>03</span><h3>Digital™</h3><p>OS énergétique, IA, IoT, data</p><b>↗</b></a>
+        <a href="../groupe.html#services"><span>04</span><h3>Services™</h3><p>Ingénierie, maintenance, Academy™</p><b>↗</b></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ NOTRE MÉTHODE ============================== -->
+  <section class="section process" id="process">
+    <div class="container">
+      <p class="eyebrow gold">✦ NOTRE MÉTHODE</p>
+      <h2>Faire circuler le capital.<br>Créer de la valeur.</h2>
+      <div class="steps">
+        <div><span>01</span><h3>Identifier</h3><p>Des besoins réels et des actifs essentiels.</p></div>
+        <div><span>02</span><h3>Structurer</h3><p>Un montage adapté au risque et au cycle de vie.</p></div>
+        <div><span>03</span><h3>Déployer</h3><p>Un financement suivi par des équipes locales.</p></div>
+        <div><span>04</span><h3>Élargir</h3><p>Des plateformes réplicables à l'échelle régionale.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== PARTENAIRES FINANCIERS =========================
+       Nouveau contenu (Mémorandum §13.7) : montre le sérieux et la diversité
+       des partenaires visés — un vrai signal de crédibilité pour un site
+       destiné aux investisseurs. -->
+  <section class="section" id="partners" style="padding:90px 0;">
+    <div class="container">
+      <p class="eyebrow gold">✦ NOS PARTENAIRES FINANCIERS</p>
+      <div class="section-head" style="margin-bottom:36px;">
+        <h2>Un dialogue ouvert avec l'ensemble<br>de l'écosystème financier.</h2>
+        <p>Capital™ structure ses financements aux côtés d'acteurs financiers reconnus, publics comme privés.</p>
+      </div>
+      <div class="cards" style="grid-template-columns:repeat(4,1fr); gap:14px;">
+        <article class="card" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Banques commerciales</h3></article>
+        <article class="card" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Banques de développement</h3></article>
+        <article class="card" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Investisseurs institutionnels</h3></article>
+        <article class="card" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Fonds souverains</h3></article>
+        <article class="card" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Fonds climat</h3></article>
+        <article class="card" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Agences de crédit export</h3></article>
+        <article class="card" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Investisseurs privés</h3></article>
+        <article class="card featured" style="min-height:auto; padding:20px 22px;"><h3 style="font-size:1.05rem;">Votre institution ?</h3></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FIELD NOTES ================================
+       Galerie photo repositionnée à l'intérieur de <main>, comme respiration
+       visuelle entre "Partenaires" et "Impact". Overlay allégé pour que les
+       photos restent clairement visibles (cf. style.css, .field-note). -->
+  <section class="field-notes">
+    <div class="container">
+      <p class="eyebrow gold">✦ SUR LE TERRAIN</p>
+      <div class="field-notes-grid">
+        <figure class="field-note reveal">
+          <img src="https://images.unsplash.com/photo-1638262052640-82e94d64664a?auto=format&fit=crop&w=1400&q=80" alt="Partenariat et accord de financement" loading="lazy">
+          <figcaption><span>Partenariats</span><strong>Structurer la confiance avant de structurer le capital</strong></figcaption>
+        </figure>
+        <figure class="field-note reveal">
+          <img src="https://images.unsplash.com/photo-1540232902502-64d1fc7e34ec?auto=format&fit=crop&w=1000&q=80" alt="Infrastructures électriques financées" loading="lazy">
+          <figcaption><span>Actifs financés</span><strong>Les infrastructures que nous contribuons à financer</strong></figcaption>
+        </figure>
+        <figure class="field-note reveal">
+          <img src="https://images.unsplash.com/photo-1693013112835-5f3128bb555f?auto=format&fit=crop&w=1000&q=80" alt="Poste électrique, actif énergétique" loading="lazy">
+          <figcaption><span>Impact mesurable</span><strong>Une valeur qui se mesure aussi sur le terrain</strong></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================== IMPACT ================================ -->
+  <section class="impact" id="impact">
+    <div class="container two-col">
+      <div class="reveal">
+        <p class="eyebrow gold">✦ RENDEMENT & IMPACT</p>
+        <h2>Un rendement qui se mesure aussi dans le réel.</h2>
+        <p>Chaque investissement doit contribuer à une énergie plus résiliente, à des emplois qualifiés et à une économie africaine plus compétitive.</p>
+        <a class="button outline" href="../contact.html">Recevoir la présentation investisseurs ↗</a>
+      </div>
+      <div class="impact-panel reveal">
+        <small>CAPITAL / IMPACT MAP</small>
+        <div class="rings">
+          <i>Énergie<br><small>propre</small></i>
+          <i>Emplois<br><small>qualifiés</small></i>
+          <i>Territoires<br><small>résilients</small></i>
+        </div>
+        <p>Une approche intégrée pour une création de valeur durable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CLOSING ================================ -->
+  <section class="closing">
+    <div class="container">
+      <p class="eyebrow gold">✦ NEXTAFRICA ENERGY CAPITAL™</p>
+      <h2>Le prochain actif stratégique<br>se construit maintenant.</h2>
+      <a class="button gold" href="../contact.html">Construire avec nous ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <span>© <span id="year"></span> NextAfrica ENERGY GROUP</span>
+    <div>
+      <a href="../index.html">Le Groupe</a>
+      <a href="../infrastructure/index.html">Infrastructure™</a>
+      <a href="../mobility/index.html">Mobility™</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
