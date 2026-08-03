@@ -752,3 +752,29 @@ footer{ background:var(--surface-dark); color:rgba(255,255,255,.6); padding-top:
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible{
   outline:2px solid var(--solar); outline-offset:2px;
 }
+
+/* ============================================================================
+   RESPONSIVE SERVICES — header, navigation mobile et hero
+============================================================================ */
+@media(max-width:1079px){
+  .header-inner{ height:76px; padding:0 18px; }
+  .brand-chip{ padding:5px 8px; border-radius:9px; }
+  .brand img{ height:42px; }
+  #mobile-menu{ top:76px; }
+}
+
+@media(max-width:600px){
+  .container{ padding-left:18px; padding-right:18px; }
+  .page-hero{ min-height:620px; }
+  .page-hero.short{ min-height:480px; }
+  .page-hero .hero-content{ padding:112px 0 34px; }
+  .hero-textbox,
+  .page-hero.short .hero-textbox{ padding:24px 20px; border-left-width:3px; border-radius:0 12px 12px 0; }
+  .page-hero p.lead{ font-size:.98rem; line-height:1.6; }
+  .hero-textbox .btn{ width:100%; }
+  .status-banner{ align-items:flex-start; padding:15px 16px; }
+  .status-banner a{ white-space:normal; }
+  .grid-4,.grid-5{ grid-template-columns:1fr; }
+  .step-row{ gap:12px; }
+  .step-row .step-num{ width:34px; height:34px; }
+}
