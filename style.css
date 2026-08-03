@@ -215,10 +215,14 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
   display:flex; align-items:center; justify-content:center;
   background:transparent; border-radius:0; padding:0;
   box-shadow:none;
-  border:1px solid rgba(15,111,176,.12);
+  border:0;
 }
 .brand img{ height:48px; width:auto; display:block; filter:drop-shadow(0 5px 12px rgba(0,63,107,.16)); }
 
+
+/* Le logo du pied de page doit rester lisible sur le fond sombre. */
+.footer-grid .brand-chip{ min-width:132px; min-height:78px; padding:12px 18px; background:#fff; border-radius:16px; box-shadow:0 12px 28px -12px rgba(0,0,0,.55); }
+.footer-grid .brand-chip img{ height:60px !important; width:auto; }
 .main-nav{ display:none; align-items:center; gap:18px; flex:1 1 auto; justify-content:center; min-width:0; }
 @media(min-width:1080px){ .main-nav{ display:flex; } }
 .main-nav a{
@@ -391,7 +395,7 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
    lisible tout autour, seul le texte a un fond dédié pour sa lisibilité.
 ============================================================================ */
 .page-hero{
-  position:relative; min-height:78vh; display:flex; align-items:center;
+  position:relative; min-height:100vh; display:flex; align-items:center;
   background-size:cover; background-position:center; color:#fff; overflow:hidden;
 }
 .page-hero.short{ min-height:52vh; }
@@ -476,7 +480,7 @@ h2.section-title{ font-size:clamp(1.7rem,3.4vw,2.6rem); font-weight:800; line-he
 ============================================================================ */
 .card{
   background:#fff; border-radius: var(--radius-md); padding:34px 28px;
-  border:1px solid rgba(15,111,176,.12); box-shadow:0 1px 2px rgba(15,111,176,.05);
+  border:0; box-shadow:0 1px 2px rgba(15,111,176,.05);
   transition:transform .3s ease, box-shadow .3s ease;
 }
 .card:hover{ transform:translateY(-5px); box-shadow:0 22px 44px -22px rgba(6,52,82,.28); }
@@ -702,3 +706,5 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 
+
+@media (max-width:760px){.founder-card{grid-template-columns:1fr!important}.founder-card>div:first-child{min-height:220px!important}.member-card{align-items:flex-start!important;flex-direction:column}}

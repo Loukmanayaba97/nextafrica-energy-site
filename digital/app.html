@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextAfrica ENERGY App™ — NextAfrica ENERGY Digital™</title>
+<meta name="description" content="NextAfrica ENERGY App™ : l'application mobile qui donne accès aux données énergétiques, paiements et Smart Energy Hubs™.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="scroll-progress"></div>
+<!-- ======================= EN-TÊTE / NAVIGATION ======================= -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand"><span class="brand-chip"><img src="assets/logo-original.png" alt="NextAfrica ENERGY"></span></a>
+
+    <div class="site-switch" id="site-switch">
+      <button class="site-switch-btn" aria-haspopup="true" aria-expanded="false">
+        Sites du Groupe
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="site-switch-panel">
+        <a href="../groupe.html" class="site-switch-item" style="text-decoration:none;">
+          <div><p class="name">Notre Équipe</p><p class="desc">Site institutionnel du Groupe</p></div>
+        </a>
+        <a href="../mobility/index.html" class="site-switch-item" style="text-decoration:none;"><div><p class="name">Mobility™</p><p class="desc">Smart Energy Hubs, recharge, véhicules</p></div></a>
+        <a href="../infrastructure/index.html" class="site-switch-item" style="text-decoration:none;"><div><p class="name">Infrastructure™</p><p class="desc">Production, BESS, micro-réseaux</p></div></a>
+        <div class="site-switch-item active">
+          <div><p class="name">Digital™</p><p class="desc">NextAfrica ENERGY OS™, IA, IoT — vous y êtes</p></div>
+        </div>
+        <div class="site-switch-item disabled"><div><p class="name">Services™</p><p class="desc">Ingénierie, maintenance, Academy™</p></div><span class="badge">Bientôt</span></div>
+        <a href="../capital/index.html" class="site-switch-item" style="text-decoration:none;"><div><p class="name">Capital™</p><p class="desc">Financement, PPP, finance climatique</p></div></a>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="index.html" data-nav>Accueil</a>
+
+      <div class="nav-item has-mega">
+        <a href="os.html" data-nav>Plateforme</a>
+        <div class="mega-panel">
+          <div class="mega-col-left">
+            <p class="mega-eyebrow">Le cerveau numérique</p>
+            <p class="mega-desc">NextAfrica ENERGY OS™ collecte, analyse et pilote en temps réel toutes les données du Groupe.</p>
+            <a class="mega-cta" href="os.html">DÉCOUVRIR L'OS™ →</a>
+          </div>
+          <div class="mega-col-right">
+            <p class="mega-sublabel">Accès rapide</p>
+            <a href="os.html">NextAfrica ENERGY OS™</a>
+            <a href="app.html">NextAfrica ENERGY App™</a>
+            <a href="intelligence.html">AI™, Cloud™, Grid™ &amp; IoT</a>
+            <a href="securite.html">Cybersécurité &amp; supervision</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="app.html" data-nav>App™</a>
+      <a href="securite.html" data-nav>Cybersécurité</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+
+    <div class="header-cta"><a href="contact.html" class="btn btn-solar">Nous contacter</a></div>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="mobile-menu">
+  <nav aria-label="Navigation mobile">
+    <a href="index.html" data-nav>Accueil</a>
+    <a href="os.html" data-nav>NextAfrica ENERGY OS™</a>
+    <a href="app.html" data-nav>App™</a>
+    <a href="intelligence.html" data-nav>AI™, Cloud™ &amp; IoT</a>
+    <a href="securite.html" data-nav>Cybersécurité</a>
+    <a href="contact.html" data-nav>Contact</a>
+
+    <div class="mobile-nav-item" style="border-top:2px solid rgba(79,161,214,.3); margin-top:8px; padding-top:4px;">
+      <div class="mobile-nav-head">Sites du Groupe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+      <div class="mobile-sublinks">
+        <a href="../groupe.html">Notre Équipe (site institutionnel)</a>
+        <a href="#" style="opacity:.5;">Mobility™ — bientôt disponible</a>
+        <a href="#" style="opacity:.5;">Infrastructure™ — bientôt disponible</a>
+        <a href="#" style="opacity:.5;">Services™ — bientôt disponible</a>
+        <a href="#" style="opacity:.5;">Capital™ — bientôt disponible</a>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<main>
+
+  <section class="page-hero short" style="background-image:url('https://images.pexels.com/photos/8217517/pexels-photo-8217517.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+    <div class="container hero-content">
+      <div class="hero-textbox reveal">
+        <div class="tri-bar" style="margin-bottom:18px;"><span></span><span></span><span></span></div>
+        <p class="crumb">Digital™ / NextAfrica ENERGY App™</p>
+        <h1 style="margin-top:10px;">L'énergie, dans la poche de chaque utilisateur.</h1>
+        <p class="lead">NextAfrica ENERGY App™ donne à chaque particulier, entreprise et gestionnaire de flotte un accès direct à ses données énergétiques, sa consommation et ses services.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm">
+    <div class="container">
+      <div class="status-banner reveal">
+        <span class="status-dot"></span>
+        <p><strong>Plateforme en cours de développement.</strong> L'application sera déployée progressivement, marché par marché, aux côtés des Smart Energy Hubs™.</p>
+        <a href="https://nextafricaenergy.com/vision-2050.html">Voir la feuille de route →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad">
+    <div class="container split-feature">
+      <div class="reveal">
+        <div class="section-kicker"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Ce que permettra l'App™</span></div>
+        <h3>Le prolongement mobile de NextAfrica ENERGY OS™.</h3>
+        <p>Connectée en permanence à NextAfrica ENERGY OS™, l'application donnera accès en temps réel au suivi de consommation, à la gestion des paiements et abonnements, à la localisation des Smart Energy Hubs™ et au pilotage des batteries — pour les particuliers comme pour les gestionnaires de flottes.</p>
+        <a href="os.html" class="split-link">Voir NextAfrica ENERGY OS™ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="photo-card reveal" style="background-image:url('https://images.pexels.com/photos/8217517/pexels-photo-8217517.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+        <div class="label"><p class="eyebrow">NextAfrica ENERGY App™</p><h3>L'énergie pilotée depuis un smartphone</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad bg-paper-soft">
+    <div class="container">
+      <div class="section-kicker reveal"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Fonctionnalités prévues</span></div>
+      <h2 class="section-title reveal" style="max-width:680px;">Une expérience pensée pour chaque profil d'utilisateur.</h2>
+
+      <div class="grid grid-3" style="margin-top:44px;">
+        <div class="card reveal card-spec">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16V11l2-5h12l2 5v5"/><path d="M4 16h16"/><circle cx="7.5" cy="16.5" r="1.6"/><circle cx="16.5" cy="16.5" r="1.6"/></svg></div>
+          <h3>Suivi de consommation</h3>
+          <p>Visualiser en temps réel sa consommation d'énergie et l'état de ses batteries.</p>
+        </div>
+        <div class="card reveal card-spec">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3>Paiements &amp; abonnements</h3>
+          <p>Gérer ses paiements électroniques et ses abonnements directement depuis l'application.</p>
+        </div>
+        <div class="card reveal card-spec">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v5M15 2v5M7 7h10v4a5 5 0 0 1-10 0V7Z"/><path d="M12 16v6"/></svg></div>
+          <h3>Localisation des Hubs</h3>
+          <p>Trouver le Smart Energy Hub™ le plus proche, avec disponibilité en temps réel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm bg-ink blueprint-grid" style="text-align:center;">
+    <div class="container">
+      <h2 class="section-title reveal" style="color:#fff;">Voir comment l'intelligence artificielle optimise ces données.</h2>
+      <div style="margin-top:26px; display:flex; flex-wrap:wrap; gap:14px; justify-content:center;">
+        <a href="intelligence.html" class="btn btn-solar reveal">AI™, Cloud™ &amp; IoT →</a>
+        <a href="contact.html" class="btn btn-ghost reveal">Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ PIED DE PAGE ============================ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:16px;"><span class="brand-chip"><img src="assets/logo-original.png" alt="NextAfrica ENERGY" style="height:44px;"></span></div>
+        <p style="max-width:280px; font-size:.9rem; line-height:1.6;">NextAfrica ENERGY Digital™ — le cerveau numérique de l'écosystème NextAfrica ENERGY.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Digital™</p>
+        <a href="os.html" class="footer-link">NextAfrica ENERGY OS™</a>
+        <a href="app.html" class="footer-link">NextAfrica ENERGY App™</a>
+        <a href="intelligence.html" class="footer-link">AI™, Cloud™, Grid™ &amp; IoT</a>
+        <a href="securite.html" class="footer-link">Cybersécurité &amp; supervision</a>
+      </div>
+      <div>
+        <p class="footer-heading">Le Groupe</p>
+        <a href="../groupe.html" class="footer-link">Site institutionnel</a>
+        <a href="https://nextafricaenergy.com/vision-2050.html" class="footer-link">Vision 2050</a>
+        <a href="https://nextafricaenergy.com/investisseurs.html" class="footer-link">Investisseurs</a>
+      </div>
+      <div>
+        <p class="footer-heading">Contact</p>
+        <a href="contact.html" class="footer-link">Nous écrire</a>
+        <div style="display:flex; gap:10px; margin-top:14px;">
+          <a href="#" aria-label="LinkedIn" style="width:36px; height:36px; border-radius:50%; background:rgba(79,161,214,.18); display:grid; place-items:center; transition:background-color .2s ease;" onmouseover="this.style.background='rgba(242,140,40,.25)'" onmouseout="this.style.background='rgba(79,161,214,.18)'">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color:#fff;"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="#" aria-label="X (Twitter)" style="width:36px; height:36px; border-radius:50%; background:rgba(79,161,214,.18); display:grid; place-items:center; transition:background-color .2s ease;" onmouseover="this.style.background='rgba(242,140,40,.25)'" onmouseout="this.style.background='rgba(79,161,214,.18)'">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#fff;"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.6L4.5 22H1.4l8.1-9.3L1 2h7.1l4.9 6.1L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year></span> NextAfrica ENERGY Group. Tous droits réservés.</p>
+      <div style="display:flex; gap:24px;">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

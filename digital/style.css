@@ -1,4 +1,761 @@
-:root{--blue:#005F9E;--dark:#061b31;--dark2:#0a2d49;--green:#00A86B;--green2:#66c99b;--orange:#F28C28;--orange2:#FFB066;--ink:#102233;--muted:#6f8190;--line:#dbe4e9;--head:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif;--max:1240px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#f7fafb;color:var(--ink);font:16px/1.6 var(--body)}a{text-decoration:none;color:inherit}.container{width:min(var(--max),calc(100% - 64px));margin:auto}.site-header{position:fixed;top:0;left:0;right:0;z-index:20;color:#fff;background:rgba(6,27,49,.9);border-bottom:1px solid rgba(255,255,255,.14);backdrop-filter:blur(18px);transition:.3s}.site-header.scrolled{background:rgba(6,27,49,.98);box-shadow:0 18px 36px -24px #00101f}.header-inner{height:84px;display:flex;align-items:center;gap:25px}.brand{display:flex;align-items:center;gap:10px;margin-right:auto;white-space:nowrap}.brand-mark{background:#fff;border-radius:9px;padding:5px 9px;display:flex}.brand img{width:96px;display:block}.brand-divider{height:25px;width:1px;background:rgba(255,255,255,.25)}.brand-label{font:600 13px var(--head);letter-spacing:.14em}.brand-label small{color:var(--green2);font-size:9px}.desktop-nav{display:flex;gap:24px;color:#c9d7e0;font-size:12px}.desktop-nav a:hover,.group-link:hover{color:var(--green2)}.group-link{font:600 10px var(--head);letter-spacing:.07em;text-transform:uppercase;color:#c9d7e0;white-space:nowrap}.nav-cta{padding:10px 14px;border:1px solid rgba(242,140,40,.75);color:var(--orange2);font-size:12px;font-weight:700;white-space:nowrap}.menu-toggle,.mobile-nav{display:none}.hero{min-height:790px;padding:174px 0 70px;background:var(--dark);color:#fff;position:relative;overflow:hidden}.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(102,201,155,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(102,201,155,.06) 1px,transparent 1px);background-size:62px 62px;mask-image:linear-gradient(90deg,black,transparent 85%)}.hero:after{content:'';position:absolute;right:-10%;top:-25%;width:65%;height:100%;background:radial-gradient(circle,rgba(0,168,107,.22),transparent 60%)}.signal{position:absolute;border:1px solid rgba(0,168,107,.28);border-radius:50%;transform:rotate(-25deg)}.s1{width:780px;height:300px;right:-120px;top:210px}.s2{width:700px;height:270px;right:-70px;top:230px;border-color:rgba(242,140,40,.22);transform:rotate(25deg)}.hero-layout{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center;position:relative;z-index:1}.eyebrow{display:flex;align-items:center;gap:9px;color:#89a2b3;font:600 11px var(--head);letter-spacing:.15em;text-transform:uppercase}.eyebrow span{width:28px;height:1px;background:currentColor}.eyebrow.green{color:var(--green)}.eyebrow.orange{color:var(--orange)}h1,h2,h3{font-family:var(--head);line-height:1.07;margin:0}h1{font-size:clamp(3rem,6vw,5.5rem);letter-spacing:-.07em;margin:24px 0;max-width:680px}h1 em{font-style:normal;color:var(--green2)}h2{font-size:clamp(2.2rem,4vw,4rem);letter-spacing:-.06em}h3{font-size:1.45rem;letter-spacing:-.035em}.hero-copy>p:not(.eyebrow){max-width:530px;color:#b9c9d4;font-size:1.1rem}.actions{display:flex;gap:24px;align-items:center;margin-top:34px}.button{display:inline-flex;padding:14px 19px;align-items:center;font-weight:700;font-size:13px;border:1px solid transparent;transition:.25s}.button.orange{background:var(--orange);color:var(--dark)}.button.orange:hover{background:var(--orange2);transform:translateY(-2px)}.button.outline{border-color:var(--green);color:var(--green2);margin-top:25px}.button.outline:hover{background:var(--green);color:#fff}.link{font-size:13px;color:#d3dee5}.dashboard{padding:19px 21px;background:rgba(255,255,255,.045);border:1px solid rgba(102,201,155,.35);box-shadow:0 30px 80px -38px #000;position:relative}.dash-top,.dash-metrics,.console-top,.console-bottom{display:flex;justify-content:space-between;align-items:center;color:#8ca4b3;font:10px var(--head);letter-spacing:.1em}.dash-top i{font-style:normal;color:var(--green2)}.dash-top b{display:inline-block;width:6px;height:6px;background:var(--green);border-radius:50%;margin-right:6px}.dash-map{height:300px;margin-top:16px;position:relative;background:radial-gradient(circle at 48% 52%,rgba(0,168,107,.2),transparent 34%),repeating-linear-gradient(0deg,transparent 0 59px,rgba(255,255,255,.07) 60px)}.map-lines{position:absolute;inset:15% 8%;background:linear-gradient(25deg,transparent 48%,rgba(102,201,155,.6) 49%,transparent 50%),linear-gradient(150deg,transparent 49%,rgba(242,140,40,.5) 50%,transparent 51%),linear-gradient(90deg,transparent 49%,rgba(102,201,155,.35) 50%,transparent 51%)}.node{position:absolute;width:12px;height:12px;border:2px solid var(--green2);background:var(--dark);border-radius:50%;box-shadow:0 0 0 7px rgba(0,168,107,.13),0 0 20px var(--green)}.n1{left:26%;top:42%}.n2{left:51%;top:25%}.n3{right:18%;top:56%;border-color:var(--orange2)}.n4{left:62%;bottom:16%;border-color:var(--orange2)}.map-label{position:absolute;font:9px var(--head);letter-spacing:.08em;color:#8ca4b3;background:rgba(6,27,49,.82);padding:5px 8px}.map-label strong{display:block;color:var(--green2);font-size:11px}.label-a{left:14%;top:54%}.label-b{right:8%;top:65%}.dash-metrics{gap:12px;border-top:1px solid rgba(255,255,255,.12);padding-top:15px}.dash-metrics>div{flex:1}.dash-metrics small{display:block;color:#718898;font-size:8px;margin-bottom:4px}.dash-metrics strong{font:600 1.05rem var(--head);color:#fff}.dash-metrics em{font-style:normal;color:var(--green2);font-size:9px}.hero-foot{position:absolute;bottom:28px;left:0;right:0;display:flex;justify-content:space-between;color:#7f95a4;font:10px var(--head);letter-spacing:.12em;z-index:2}.hero-foot a{color:var(--green2)}.signal-bar{display:flex;justify-content:space-around;gap:25px;padding:12px;background:var(--green);color:#fff;font:700 10px var(--head);letter-spacing:.14em;white-space:nowrap;overflow:hidden}.signal-bar b{color:var(--orange2)}.section{padding:125px 0}.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:100px}.lead-copy{font-size:1.5rem;line-height:1.35;letter-spacing:-.025em;max-width:650px}.mini-stats{display:flex;gap:35px;margin-top:52px}.mini-stats span{color:var(--muted);font-size:12px}.mini-stats b{display:block;color:var(--blue);font:600 23px var(--head);margin-bottom:7px}.dark{background:var(--dark);color:#fff}.section-head{display:grid;grid-template-columns:1fr .65fr;gap:80px;align-items:end;margin:22px 0 52px}.section-head>p{color:#a9bbc6;max-width:380px}.tech-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.tech-card{min-height:330px;padding:24px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.045);display:flex;flex-direction:column}.tech-card.featured{border-color:rgba(0,168,107,.7);background:linear-gradient(145deg,rgba(0,168,107,.2),rgba(255,255,255,.03))}.tech-card>span{color:#8399a8;font:11px var(--head)}.tech-card>b{font-size:30px;color:var(--green2);margin:30px 0 35px}.tech-card p{color:#9db0bc;font-size:.9rem}.users{background:#eef5f4}.user-list{border-top:1px solid #b9ceca;margin-top:55px}.user-card{display:grid;grid-template-columns:65px 1fr auto;align-items:center;gap:20px;padding:23px 0;border-bottom:1px solid #b9ceca;transition:.25s}.user-card:hover{padding-left:12px;color:var(--blue)}.user-card>span{color:var(--orange);font:600 12px var(--head)}.user-card p{margin:5px 0 0;color:var(--muted);font-size:.9rem}.user-card>b{font-size:23px;color:var(--green)}.security{padding:130px 0;background:var(--dark2);color:#fff}.security-layout{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}.security p{color:#b5c4cd;max-width:500px}.security-console{border:1px solid rgba(102,201,155,.35);padding:21px;min-height:380px;background:radial-gradient(circle at 50% 50%,rgba(0,168,107,.2),transparent 45%)}.console-core{height:270px;position:relative;display:grid;place-items:center}.core-ring{width:145px;height:145px;border:1px solid var(--green2);border-radius:50%;display:grid;place-items:center;color:var(--green2);font:700 18px var(--head);box-shadow:0 0 0 20px rgba(0,168,107,.05),0 0 0 42px rgba(0,168,107,.025)}.orbit-dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--orange);box-shadow:0 0 16px var(--orange)}.d1{top:48px;left:27%}.d2{right:24%;bottom:52px;background:var(--green2);box-shadow:0 0 16px var(--green)}.d3{right:20%;top:60px;background:var(--orange2)}.console-bottom{border-top:1px solid rgba(255,255,255,.13);padding-top:14px;font-size:9px}.closing{padding:140px 0;background:var(--orange);color:var(--dark)}.closing h2{margin:22px 0 30px}.closing .button.orange{background:var(--dark);color:var(--orange2)}footer{background:#041424;color:#8ba1af;padding:23px 0;font-size:12px}footer .container{display:flex;justify-content:space-between}footer div div{display:flex;gap:20px;color:#c4d2da}footer a:hover{color:var(--green2)}.reveal{opacity:0;transform:translateY(18px);transition:.65s ease}.reveal.in{opacity:1;transform:none}
-@media(max-width:960px){.container{width:min(var(--max),calc(100% - 40px))}.desktop-nav,.group-link,.nav-cta{display:none}.menu-toggle{display:block;margin-left:auto;background:none;border:0;color:#fff;font-size:24px}.mobile-nav{display:none;padding:18px 20px 26px;border-top:1px solid rgba(255,255,255,.12);gap:16px}.mobile-nav.open{display:grid}.mobile-nav a{color:#d8e4ea}.mobile-nav a:last-child{color:var(--orange2)}.header-inner{height:74px}.hero{padding-top:135px;min-height:auto;padding-bottom:105px}.hero-layout,.split,.security-layout{grid-template-columns:1fr;gap:55px}.hero h1{font-size:clamp(3rem,14vw,5rem)}.dashboard{margin-bottom:10px}.hero-foot{bottom:26px}.section{padding:85px 0}.section-head{grid-template-columns:1fr;gap:18px}.tech-grid{grid-template-columns:1fr 1fr}.tech-card{min-height:270px}.mini-stats{gap:18px}.lead-copy{font-size:1.3rem}footer .container{display:grid;gap:15px}}
-@media(max-width:560px){.tech-grid{grid-template-columns:1fr}.dash-map{height:240px}.dash-metrics strong{font-size:.9rem}.hero-foot span{display:none}.hero-foot{justify-content:flex-end}.user-card{grid-template-columns:40px 1fr auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none}}
+/* ============================================================================
+   NEXTAFRICA ENERGY DIGITAL™ — FEUILLE DE STYLE (style.css)
+   ----------------------------------------------------------------------------
+   Site de plateforme autonome dédié à Digital™ (NextAfrica ENERGY OS™,
+   App™, AI™, Cloud™, Grid™, IoT, Digital Twin, cybersécurité, centre
+   national de supervision) — le cerveau numérique du Groupe.
+   Comme Mobility™ et Infrastructure™, ce site partage les jetons de couleur
+   du Brand Book et la même mécanique (header, méga-menu, sélecteur
+   inter-sites, animations) — mais avec une vision artistique qui lui est
+   propre : Digital™ ne prend NI le Bleu Horizon (Le Groupe / Mobility™) NI
+   le Vert Émeraude (Infrastructure™) comme couleur unique dominante. Ici,
+   les fonds sombres sont un graphite quasi-noir — un "canevas d'interface"
+   neutre — sur lequel les deux couleurs technologiques de la marque
+   (Bleu Horizon + Vert Émeraude) circulent ensemble en dégradé, comme les
+   deux flux de données qu'Digital™ relie en permanence (Infrastructure™ et
+   Mobility™). L'Orange Solaire reste, comme partout, réservé aux boutons
+   d'action.
+   La signature graphique n'est plus une trame de plan technique (comme
+   Infrastructure™) mais un semis de nœuds reliés par des lignes fines,
+   évoquant un réseau de données / circuit imprimé — et les coins sont plus
+   arrondis, empruntant au vocabulaire des interfaces logicielles plutôt
+   qu'à celui du génie civil.
+
+   Sommaire :
+     1. VARIABLES (jetons de design : couleurs, typo, rayons...)
+     2. RESET & BASES (styles de fond communs à tout le HTML)
+     3. UTILITAIRES (petites classes réutilisables : container, eyebrow...)
+     4. SIGNATURE DE MARQUE (tri-barre + trame "réseau de nœuds")
+     5. ANIMATIONS (apparition au scroll, barre de progression)
+     6. EN-TÊTE / NAVIGATION (header fixe + menu mobile)
+     7. BOUTONS
+     8. HERO (grande bannière photo en haut de chaque page)
+     9. SECTIONS GÉNÉRIQUES (fonds, titres de section)
+    10. CARTES (cards standard, cards sombres, cards photo en duoton)
+    11. ICÔNES (badge rond contenant les pictogrammes SVG)
+    12. GRILLES
+    13. LIGNES "PLATEFORME" (présentation alternée image/texte)
+    14. CITATIONS / MANIFESTE
+    15. STATS / SPÉCIFICATIONS TECHNIQUES
+    16. FORMULAIRE DE CONTACT
+    17. PIED DE PAGE
+============================================================================ */
+
+
+/* ============================================================================
+   1. VARIABLES — jetons de design (design tokens)
+============================================================================ */
+:root{
+  /* -- Couleurs institutionnelles (issues du Brand Book) -- */
+  --horizon:        #005F9E;  /* Bleu Horizon : l'un des deux flux de données visualisés */
+  --horizon-dark:   #003F6B;
+  --horizon-light:  #4FA1D6;
+  --emerald:        #00A86B;  /* Vert Émeraude : le second flux de données visualisé */
+  --emerald-dark:   #00784C;
+  --emerald-light:  #4FD9A6;
+  --solar:          #F28C28;  /* Orange Solaire : appel à l'action (commun à tout l'écosystème) */
+  --solar-dark:     #D6721A;
+  --solar-light:    #FFB066;
+  --graphite:       #4A4A4A;  /* Gris Graphite : texte courant */
+  --graphite-light: #8A8A8A;
+
+  /* -- Fonds sombres "institutionnels" -- */
+  --ink:            #0A1622;
+  --ink-soft:       #0C1A26;
+  --ink-line:       #1B2C3A;
+
+  /* -- Fonds sombres de section : un graphite quasi-noir neutre (ni bleu
+        ni vert), pensé comme un "canevas d'interface" plutôt qu'une
+        couleur de marque — c'est le dégradé horizon/emerald qui apporte
+        la couleur, en surimpression. Identité propre à Digital™. -- */
+  --surface-dark:      #0B0E13;  /* Fond des sections sombres — graphite quasi-noir */
+  --surface-dark-soft: #171B24;  /* Fond des cartes sur section sombre */
+  --surface-dark-line: #262C38;  /* Traits de séparation sur section sombre */
+
+  /* -- Fonds clairs -- */
+  --paper:          #FFFFFF;
+  --paper-soft:     #F5F6F8;   /* gris très clair, neutre */
+
+  /* -- Familles de polices (cf. Brand Book, partie IV.21) -- */
+  --font-display: 'Roboto', sans-serif;
+  --font-body:    'Roboto', sans-serif;
+  --font-data:    'Roboto', sans-serif;
+
+  /* -- Largeur maximale du contenu -- */
+  --container: 1240px;
+
+  /* -- Rayons de coins : plus généreux qu'Infrastructure™, empruntés au
+        vocabulaire des interfaces logicielles (cartes, app, dashboard)
+        plutôt qu'à celui du génie civil. -- */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+}
+
+/* ============================================================================
+   2. RESET & BASES
+============================================================================ */
+*, *::before, *::after{ box-sizing: border-box; }
+
+html{
+  scroll-behavior: smooth;      /* défilement doux vers les ancres #id     */
+  scroll-padding-top: 100px;    /* évite que le header fixe cache le titre */
+}
+
+body{
+  margin:0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.65;
+  overflow-x: hidden; /* sécurité anti débordement horizontal */
+}
+
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3,h4{ font-family: var(--font-display); margin:0; letter-spacing:-0.01em; }
+p{ margin:0; }
+ul{ margin:0; padding:0; list-style:none; }
+button{ font-family:inherit; cursor:pointer; background:none; border:none; }
+
+
+/* ============================================================================
+   3. UTILITAIRES — petites classes réutilisées sur toutes les pages
+============================================================================ */
+.container{ max-width: var(--container); margin:0 auto; padding:0 24px; }
+@media(min-width:1024px){ .container{ padding:0 40px; } }
+
+.eyebrow{
+  font-family: var(--font-display);
+  font-weight:700;
+  font-size:12.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+
+.text-graphite{ color: var(--graphite); }
+.max-w-prose{ max-width:640px; }
+.mx-auto{ margin-left:auto; margin-right:auto; }
+
+
+/* ============================================================================
+   4. SIGNATURE DE MARQUE — la "tri-barre"
+   ----------------------------------------------------------------------------
+   Élément graphique original du site : il reprend directement les 3 barres
+   colorées du "E" du logo NEXT (bleu / vert / orange). Réutilisé comme
+   séparateur avant chaque titre de section pour une identité cohérente.
+============================================================================ */
+.tri-bar{ display:flex; height:5px; width:64px; border-radius:3px; overflow:hidden; }
+.tri-bar span{ flex:1; }
+.tri-bar span:nth-child(1){ background:var(--horizon); }
+.tri-bar span:nth-child(2){ background:var(--emerald); }
+.tri-bar span:nth-child(3){ background:var(--solar); }
+.tri-bar.center{ margin:0 auto; }
+.tri-bar.lg{ width:96px; height:6px; }
+
+.section-kicker{ display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+.section-kicker .eyebrow{ color: var(--horizon); }
+.bg-ink .section-kicker .eyebrow{ color: var(--solar-light); }
+
+/* Texture "grain" très subtile sur les fonds sombres : donne un rendu
+   premium plutôt qu'un aplat plat. */
+.bg-ink{
+  background-color: var(--surface-dark);
+  color:#fff;
+  background-image:
+    radial-gradient(circle at 12% 15%, rgba(0,95,158,.30), transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(0,168,107,.26), transparent 45%);
+}
+
+/* Variante "réseau de nœuds" : semis de points reliés, façon circuit
+   imprimé / graphe de données — signature graphique propre à Digital™,
+   qui remplace la trame de plan technique d'Infrastructure™ et le grain
+   premium du Groupe/Mobility™. Les nœuds alternent Bleu Horizon et Vert
+   Émeraude, les deux flux de données que la plateforme relie en continu. */
+.blueprint-grid{
+  background-image:
+    radial-gradient(circle, rgba(79,161,214,.35) 1.6px, transparent 1.6px),
+    radial-gradient(circle, rgba(79,217,166,.30) 1.6px, transparent 1.6px),
+    linear-gradient(120deg, rgba(79,161,214,.08) 1px, transparent 1px),
+    linear-gradient(-60deg, rgba(79,217,166,.08) 1px, transparent 1px);
+  background-size: 64px 64px, 64px 64px, 32px 32px, 32px 32px;
+  background-position: 0 0, 32px 32px, 0 0, 0 0;
+}
+
+
+/* ============================================================================
+   5. ANIMATIONS
+============================================================================ */
+#scroll-progress{
+  position:fixed; top:0; left:0; height:3px; width:0%; z-index:200;
+  background:linear-gradient(90deg, var(--horizon), var(--emerald), var(--solar));
+  transition:width .1s linear;
+}
+
+.reveal{ opacity:0; transform:translateY(10px); transition:opacity .5s ease, transform .5s ease; }
+.reveal.in{ opacity:1; transform:none; }
+/* Filet de sécurité : si le JS ne se charge pas ou si l'observateur ne se
+   déclenche pas pour une raison quelconque, le contenu redevient visible
+   après un court délai — jamais de section vide en cas de souci technique. */
+@keyframes reveal-fallback{ to{ opacity:1; transform:none; } }
+.reveal{ animation: reveal-fallback 0s ease-in 1.2s forwards; }
+@media (prefers-reduced-motion: reduce){
+  .reveal{ opacity:1; transform:none; transition:none; animation:none; }
+}
+
+
+/* ============================================================================
+   6. EN-TÊTE / NAVIGATION
+============================================================================ */
+#site-header{
+  position:fixed; inset:0 0 auto 0; z-index:100;
+  transition: background-color .35s ease, box-shadow .35s ease, border-color .35s ease;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  /* Fond toujours semi-opaque dès le chargement : garantit que le logo (et
+     le texte de nav) restent lisibles sur n'importe quelle photo de hero,
+     au lieu de dépendre de la luminosité de l'image du moment. */
+  background: rgba(11,14,19,.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+#site-header.scrolled{
+  background: rgba(11,14,19,.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-color: rgba(255,255,255,.1);
+  box-shadow: 0 8px 30px rgba(0,0,0,.25);
+}
+
+.header-inner{
+  max-width: var(--container); margin:0 auto; padding:0 24px;
+  height:96px; display:flex; align-items:center; justify-content:space-between;
+}
+@media(min-width:1024px){ .header-inner{ padding:0 40px; } }
+
+/* ============================================================================
+   LOGO (marque) — utilisé dans le header et le footer
+   ----------------------------------------------------------------------------
+   Le fichier logo-original.png est la version COMPLÈTE du logo (toutes les
+   couleurs de la charte : bleu Horizon, vert Émeraude, orange Solaire) sur
+   son fond blanc d'origine — c'est la version demandée par le client, plutôt
+   qu'une version monochrome blanche.
+   Comme ce fichier a un fond blanc plein (pas transparent), on l'enveloppe
+   dans une "chip" (.brand-chip) : un petit encart blanc à coins arrondis,
+   qui isole proprement le logo du fond sombre du header/footer et évite
+   un rectangle blanc "brut" qui collerait mal au design. C'est cette chip,
+   et non le logo lui-même, qui porte l'arrondi et l'ombre légère.
+============================================================================ */
+.brand{ display:flex; align-items:center; gap:10px; }
+.brand-chip{
+  display:flex; align-items:center; justify-content:center;
+  background:#fff; border-radius:12px; padding:8px 14px;
+  box-shadow:0 4px 14px -4px rgba(11,14,19,.35);
+}
+.brand img{ height:52px; width:auto; display:block; }
+
+.main-nav{ display:none; align-items:center; gap:22px; }
+@media(min-width:1080px){ .main-nav{ display:flex; } }
+.main-nav a{
+  font-family:var(--font-display); font-weight:600; font-size:13px;
+  letter-spacing:.04em; text-transform:uppercase; color:rgba(255,255,255,.78);
+  padding:6px 0; position:relative; transition:color .2s ease;
+}
+.main-nav a:hover, .main-nav a.active{ color:#fff; }
+.main-nav a::after{
+  content:''; position:absolute; left:0; right:0; bottom:-8px; height:2px;
+  background:var(--solar); transform:scaleX(0); transform-origin:left;
+  transition:transform .25s ease;
+}
+.main-nav a:hover::after, .main-nav a.active::after{ transform:scaleX(1); }
+
+.header-cta{ display:none; }
+@media(min-width:1300px){ .header-cta{ display:flex; align-items:center; gap:18px; } }
+
+/* ============================================================================
+   MÉGA-MENU — panneau déroulant au survol (desktop) / clic (mobile)
+   ----------------------------------------------------------------------------
+   Chaque item de nav portant la classe .has-mega peut ouvrir un panneau
+   .mega-panel contenant une description + des sous-liens. Couleurs dérivées
+   du bleu/vert de marque (pas de gris neutre) pour rester "on-brand".
+============================================================================ */
+.nav-item{ position:relative; }
+.mega-panel{
+  position:absolute; top:calc(100% + 18px); left:50%; transform:translateX(-50%) translateY(8px);
+  width:480px; background:#fff; border-radius:14px; padding:0;
+  box-shadow:0 30px 60px -24px rgba(0,60,95,.35); border:1px solid rgba(0,168,107,.10);
+  opacity:0; visibility:hidden; transition:opacity .22s ease, transform .22s ease, visibility .22s;
+  z-index:150; display:grid; grid-template-columns:1fr 1fr; overflow:hidden;
+}
+.nav-item.open .mega-panel,
+.nav-item:hover .mega-panel{ opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
+/* Colonne gauche : contexte + CTA, sur fond légèrement teinté (isolée, comme un encart) */
+.mega-col-left{ background:var(--paper-soft); padding:26px 24px; border-right:1px solid rgba(0,168,107,.12); }
+.mega-panel .mega-eyebrow{ font-family:var(--font-display); font-weight:700; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--horizon-dark); }
+.mega-panel p.mega-desc{ margin-top:8px; font-size:.86rem; line-height:1.55; color:var(--graphite); }
+.mega-panel a.mega-cta{
+  display:inline-flex; margin-top:16px; font-family:var(--font-display); font-weight:700; font-size:11.5px;
+  color:#fff; background:var(--horizon); padding:9px 16px; border-radius:7px; letter-spacing:.03em;
+}
+.mega-panel a.mega-cta:hover{ background:var(--horizon-dark); }
+/* Colonne droite : simple liste de sous-liens, sur fond blanc */
+.mega-col-right{ padding:26px 22px; display:flex; flex-direction:column; justify-content:center; gap:4px; }
+.mega-col-right .mega-sublabel{ font-family:var(--font-data); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--graphite-light, #8A8A8A); margin-bottom:8px; }
+.mega-col-right a{ font-size:.92rem; font-weight:600; color:var(--ink); padding:8px 0; }
+.mega-col-right a:hover{ color:var(--horizon); }
+
+/* ============================================================================
+   SÉLECTEUR INTER-SITES — "Sites du Groupe"
+   ----------------------------------------------------------------------------
+   Composant placé entre le logo et la navigation. Liste les 6 sites du
+   Groupe ; les 5 sites de plateformes non encore développés apparaissent
+   désactivés ("Bientôt disponible"), teinte émeraude très douce (pas grise).
+============================================================================ */
+.site-switch{ position:relative; margin-right:8px; display:none; }
+@media(min-width:1080px){ .site-switch{ display:block; } }
+.site-switch-btn{
+  display:flex; align-items:center; gap:7px; font-family:var(--font-display); font-weight:600; font-size:12px;
+  letter-spacing:.03em; text-transform:uppercase; color:rgba(255,255,255,.85);
+  padding:9px 14px; border-radius:20px; border:1px solid rgba(255,255,255,.25);
+  transition:border-color .2s ease, background-color .2s ease;
+}
+.site-switch-btn:hover, .site-switch.open .site-switch-btn{ border-color:var(--solar-light); background:rgba(242,140,40,.08); }
+.site-switch-btn svg{ width:13px; height:13px; transition:transform .2s ease; }
+.site-switch.open .site-switch-btn svg{ transform:rotate(180deg); }
+.site-switch-panel{
+  position:absolute; top:calc(100% + 14px); left:0; width:300px; background:#fff; border-radius:14px;
+  padding:10px; box-shadow:0 30px 60px -24px rgba(0,60,95,.35); border:1px solid rgba(0,168,107,.10);
+  opacity:0; visibility:hidden; transform:translateY(8px); transition:opacity .2s ease, transform .2s ease, visibility .2s;
+  z-index:150;
+}
+.site-switch.open .site-switch-panel{ opacity:1; visibility:visible; transform:none; }
+.site-switch-item{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:11px 12px; border-radius:9px; }
+.site-switch-item.active{ background:rgba(0,168,107,.08); }
+.site-switch-item .name{ font-family:var(--font-display); font-weight:700; font-size:.87rem; color:var(--ink); }
+.site-switch-item .desc{ font-size:.74rem; color:var(--graphite); margin-top:2px; }
+.site-switch-item.active .name{ color:var(--horizon); }
+.site-switch-item.active::after{ content:'●'; color:var(--horizon); font-size:10px; }
+.site-switch-item.disabled{ opacity:.55; cursor:default; }
+.site-switch-item.disabled .badge{
+  font-family:var(--font-data); font-size:9.5px; letter-spacing:.04em; text-transform:uppercase;
+  color:var(--horizon-dark); background:rgba(0,95,158,.12); padding:2px 8px; border-radius:10px; white-space:nowrap;
+}
+.site-switch-item:not(.disabled):hover{ background:rgba(0,168,107,.06); }
+
+.burger{ display:grid; place-items:center; width:42px; height:42px; color:#fff; }
+@media(min-width:1080px){ .burger{ display:none; } }
+
+#mobile-menu{
+  position:fixed; top:96px; left:0; right:0; bottom:0; background:var(--surface-dark);
+  transform:translateX(100%); transition:transform .35s ease; overflow-y:auto; z-index:99;
+}
+#mobile-menu.open{ transform:translateX(0); }
+#mobile-menu nav{ display:flex; flex-direction:column; padding:28px 24px 60px; gap:2px; }
+#mobile-menu a{
+  font-family:var(--font-display); font-weight:600; font-size:15px; text-transform:uppercase;
+  letter-spacing:.03em; color:rgba(255,255,255,.85); padding:16px 4px; border-bottom:1px solid rgba(255,255,255,.08);
+}
+#mobile-menu a.active{ color:var(--solar); }
+
+/* Accordéon mobile pour les sous-liens (remplace le méga-menu flottant) */
+.mobile-nav-item{ border-bottom:1px solid rgba(255,255,255,.08); }
+.mobile-nav-item .mobile-nav-head{
+  display:flex; align-items:center; justify-content:space-between; padding:16px 4px;
+  font-family:var(--font-display); font-weight:600; font-size:15px; text-transform:uppercase;
+  letter-spacing:.03em; color:rgba(255,255,255,.85);
+}
+.mobile-nav-item .mobile-nav-head svg{ width:16px; height:16px; transition:transform .2s ease; color:var(--solar-light); }
+.mobile-nav-item.open .mobile-nav-head svg{ transform:rotate(180deg); }
+.mobile-sublinks{ max-height:0; overflow:hidden; transition:max-height .25s ease; padding-left:6px; }
+.mobile-nav-item.open .mobile-sublinks{ max-height:400px; padding-bottom:14px; }
+.mobile-sublinks a{ display:block; padding:9px 4px; font-size:.86rem; color:rgba(255,255,255,.6); text-transform:none; letter-spacing:0; font-weight:500; }
+.mobile-sublinks a:hover{ color:var(--solar-light); }
+
+
+/* ============================================================================
+   7. BOUTONS
+============================================================================ */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  font-family:var(--font-display); font-weight:700; font-size:13.5px; letter-spacing:.03em;
+  padding:15px 28px; border-radius:8px; border:1px solid transparent;
+  transition:transform .25s ease, box-shadow .25s ease, background-color .25s ease, border-color .25s ease;
+  white-space:nowrap;
+}
+.btn-solar{ background:var(--solar); color:#fff; box-shadow:0 10px 26px -8px rgba(242,140,40,.55); }
+.btn-solar:hover{ background:var(--solar-dark); transform:translateY(-2px); }
+.btn-ghost{ color:#fff; border-color:rgba(255,255,255,.35); }
+.btn-ghost:hover{ border-color:#fff; background:rgba(255,255,255,.06); transform:translateY(-2px); }
+.btn-outline-ink{ color:var(--ink); border-color:rgba(0,168,107,.35); }
+.btn-outline-ink:hover{ border-color:var(--horizon); background:rgba(0,95,158,.05); }
+.btn-emerald{ background:var(--emerald); color:#fff; }
+.btn-emerald:hover{ background:var(--emerald-dark); transform:translateY(-2px); }
+
+
+/* ============================================================================
+   8. HERO — grande bannière photo en tête de chaque page
+   ----------------------------------------------------------------------------
+   Refonte inspirée de la structure NextEra : au lieu d'un dégradé plein écran
+   qui assombrit toute la photo, le texte repose désormais dans une "boîte"
+   semi-opaque (bleu-marine translucide) posée SUR la photo — la photo reste
+   lisible tout autour, seul le texte a un fond dédié pour sa lisibilité.
+============================================================================ */
+.page-hero{
+  position:relative; min-height:78vh; display:flex; align-items:center;
+  background-size:cover; background-position:center; color:#fff; overflow:hidden;
+}
+.page-hero.short{ min-height:52vh; }
+
+/* Léger voile vert-noir sur toute la photo (garde les couleurs de marque
+   perceptibles même là où il n'y a pas de boîte de texte) */
+.page-hero::before{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(160deg, rgba(0,20,35,.42), rgba(11,14,19,.55));
+  mix-blend-mode:multiply;
+}
+/* Semis de nœuds superposé à la photo — signature visuelle propre à
+   Digital™ (réseau de données), absente des autres sites du Groupe. */
+.page-hero::after{
+  content:''; position:absolute; inset:0;
+  background-image:
+    radial-gradient(circle, rgba(79,161,214,.30) 1.6px, transparent 1.6px),
+    radial-gradient(circle, rgba(79,217,166,.26) 1.6px, transparent 1.6px);
+  background-size: 60px 60px, 60px 60px;
+  background-position: 0 0, 30px 30px;
+  mask-image: linear-gradient(180deg, rgba(0,0,0,.9) 0%, transparent 75%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.9) 0%, transparent 75%);
+}
+.page-hero .hero-content{ position:relative; z-index:2; padding:150px 0 64px; width:100%; }
+
+/* La boîte translucide qui porte le texte — accent Émeraude (et non Solaire),
+   coin plus net, pour marquer l'identité propre à Infrastructure™. */
+.hero-textbox{
+  background:rgba(11,14,19,.68); backdrop-filter:blur(2px); -webkit-backdrop-filter:blur(2px);
+  border-left:4px solid var(--horizon-light); padding:38px 42px; max-width:660px; border-radius:0 14px 14px 0;
+}
+.page-hero.short .hero-textbox{ padding:30px 36px; }
+.page-hero h1{ font-size:clamp(2rem,4.2vw,3.2rem); line-height:1.12; font-weight:800; }
+.page-hero p.lead{ margin-top:20px; max-width:560px; font-size:1.05rem; color:rgba(255,255,255,.88); line-height:1.7; }
+.crumb{ font-family:var(--font-data); font-size:12.5px; color:rgba(255,255,255,.7); letter-spacing:.05em; }
+
+
+/* ============================================================================
+   9. SECTIONS GÉNÉRIQUES
+============================================================================ */
+section{ position:relative; }
+.section-pad{ padding:96px 0; }
+@media(min-width:1024px){ .section-pad{ padding:132px 0; } }
+.section-pad-sm{ padding:72px 0; }
+.bg-paper-soft{
+  background-color: var(--paper-soft);
+  background-image:
+    radial-gradient(circle at 8% 8%, rgba(0,95,158,.05), transparent 40%),
+    radial-gradient(circle at 92% 92%, rgba(0,168,107,.06), transparent 40%);
+}
+.bg-emerald{ background: var(--emerald); color:#fff; }
+
+h2.section-title{ font-size:clamp(1.7rem,3.4vw,2.6rem); font-weight:800; line-height:1.15; }
+
+/* ============================================================================
+   TERM-GRID — liste de mots-clés séparés par un tiret, rangée en colonnes
+   ----------------------------------------------------------------------------
+   Remplace une phrase à virgules (ex. "Raison d'être, vision, mission,
+   ambition.") par une rangée d'items courts, chacun précédé d'un tiret "—"
+   de la couleur de marque, répartis en 2 colonnes sur mobile et 4 colonnes
+   à partir du format tablette large — demandé pour la section "Ce qui nous
+   définit" de la page Notre Équipe, mais réutilisable ailleurs si besoin.
+============================================================================ */
+.term-grid{
+  display:grid; grid-template-columns:repeat(2,1fr); gap:14px 28px;
+  margin-top:22px;
+}
+@media(min-width:820px){
+  .term-grid{ grid-template-columns:repeat(4,1fr); }
+}
+.term-grid .term-item{
+  display:flex; align-items:baseline; gap:10px;
+  font-family:var(--font-display); font-weight:700; font-size:1.02rem; color:var(--ink);
+}
+/* Le tiret lui-même : un petit trait horizontal coloré, pas juste le
+   caractère typographique "—", pour un rendu plus graphique et net */
+.term-grid .term-item::before{
+  content:''; display:inline-block; width:16px; height:2px; flex-shrink:0;
+  background:var(--solar); border-radius:2px;
+}
+/* Variante sur fond sombre (si ce composant est utilisé dans une section
+   .bg-ink) : texte blanc, tiret en orange clair pour rester visible */
+.bg-ink .term-grid .term-item{ color:#fff; }
+.bg-ink .term-grid .term-item::before{ background:var(--solar-light); }
+
+
+/* ============================================================================
+   10. CARTES
+============================================================================ */
+.card{
+  background:#fff; border-radius: var(--radius-md); padding:34px 28px;
+  border:1px solid rgba(0,168,107,.12); box-shadow:0 1px 2px rgba(0,168,107,.05);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.card:hover{ transform:translateY(-5px); box-shadow:0 22px 44px -22px rgba(11,14,19,.28); }
+.card .num{ font-family:var(--font-data); font-size:13px; color:var(--horizon-dark); letter-spacing:.08em; font-weight:600; }
+.card h3{ margin-top:14px; font-size:1.15rem; }
+.card p{ margin-top:10px; color:var(--graphite); font-size:.96rem; }
+
+/* Variante de carte avec photo en tête (utilisée pour les 9 fonctions du Hub) :
+   la photo occupe le haut de la carte en pleine largeur, coins arrondis
+   assortis à la carte, contenu (icône/titre/texte) en dessous avec son
+   padding habituel. */
+.card.card-photo{ padding:0; overflow:hidden; }
+.card.card-photo .card-photo-img{
+  width:100%; aspect-ratio:16/10; background-size:cover; background-position:center;
+}
+.card.card-photo .card-photo-body{ padding:24px 26px 28px; }
+.card.card-photo .icon-badge{ margin-bottom:14px; }
+
+/* Variante "fiche technique" : accent supérieur plein largeur au lieu de
+   l'icône centrée — signature propre à Infrastructure™, plus proche d'une
+   fiche produit / spec sheet que d'une carte marketing classique. */
+.card.card-spec{ border-top:3px solid var(--horizon); border-radius: 0 0 var(--radius-sm) var(--radius-sm); padding-top:26px; }
+.card.card-spec .icon-badge{ border-radius: var(--radius-sm); }
+
+.dark-card{
+  background:var(--surface-dark-soft); border:1px solid var(--surface-dark-line); border-radius: var(--radius-md);
+  padding:32px 28px; color:#fff; transition:transform .3s ease, border-color .3s ease;
+}
+.dark-card:hover{ transform:translateY(-4px); border-color:rgba(242,140,40,.35); }
+.dark-card p{ color:rgba(255,255,255,.65); }
+
+/* Carte photo en "duoton" : la photo est légèrement teintée en bleu marine
+   puis assombrie en bas, afin que toutes les photographies du site
+   partagent la même signature colorimétrique. */
+.photo-card{
+  border-radius: var(--radius-lg); overflow:hidden; position:relative; aspect-ratio:4/3;
+  background-size:cover; background-position:center;
+}
+.photo-card::before{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(135deg, rgba(0,60,95,.35), rgba(11,14,19,.25));
+  mix-blend-mode:multiply;
+}
+.photo-card::after{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(11,14,19,0) 35%, rgba(11,14,19,.9) 100%);
+}
+.photo-card .label{ position:absolute; left:0; right:0; bottom:0; padding:22px; z-index:2; color:#fff; }
+.photo-card .label .eyebrow{ color:var(--solar-light); }
+.photo-card .label h3{ margin-top:6px; font-size:1.15rem; color:#fff; }
+
+
+/* ============================================================================
+   11. ICÔNES — badges ronds contenant les pictogrammes SVG
+   ----------------------------------------------------------------------------
+   Plutôt que d'illustrer les concepts abstraits (Excellence, Innovation...)
+   avec des photos génériques, on utilise des pictogrammes dessinés sur
+   mesure : plus sobre, plus "premium", cohérent avec les couleurs de marque.
+============================================================================ */
+.icon-badge{
+  width:52px; height:52px; border-radius:16px; display:grid; place-items:center;
+  background:linear-gradient(135deg, rgba(0,95,158,.14), rgba(0,168,107,.14));
+  color:var(--horizon); margin-bottom:18px; flex-shrink:0;
+}
+.bg-ink .icon-badge{ background:linear-gradient(135deg, rgba(79,161,214,.22), rgba(79,217,166,.20)); color:var(--solar-light); }
+.icon-badge svg{ width:26px; height:26px; }
+
+
+/* ============================================================================
+   12. GRILLES
+============================================================================ */
+.grid{ display:grid; gap:24px; }
+.grid-2{ grid-template-columns:1fr; }
+.grid-3{ grid-template-columns:1fr; }
+.grid-4{ grid-template-columns:repeat(2,1fr); }
+.grid-5{ grid-template-columns:repeat(2,1fr); }
+@media(min-width:720px){
+  .grid-2{ grid-template-columns:1fr 1fr; }
+  .grid-3{ grid-template-columns:repeat(2,1fr); }
+  .grid-4{ grid-template-columns:repeat(2,1fr); }
+}
+@media(min-width:1024px){
+  .grid-3{ grid-template-columns:repeat(3,1fr); }
+  .grid-4{ grid-template-columns:repeat(4,1fr); }
+  .grid-5{ grid-template-columns:repeat(5,1fr); }
+}
+
+.stat .n{ font-family:var(--font-data); font-weight:700; font-size:2.4rem; color:var(--horizon); line-height:1; }
+.bg-ink .stat .n{ color:var(--solar-light); }
+.stat .l{ margin-top:8px; font-size:.85rem; color:var(--graphite); letter-spacing:.02em; }
+.bg-ink .stat .l{ color:rgba(255,255,255,.6); }
+
+
+/* ============================================================================
+   13. LIGNES "PLATEFORME" — présentation alternée photo / texte
+============================================================================ */
+.platform-row{
+  display:grid; grid-template-columns:1fr; gap:32px; align-items:center;
+  padding:52px 0; border-top:1px solid rgba(0,168,107,.15);
+}
+@media(min-width:900px){ .platform-row{ grid-template-columns: 1.1fr 1fr; gap:60px; } }
+.platform-row:last-child{ border-bottom:1px solid rgba(0,168,107,.15); }
+.platform-row .tag{
+  display:inline-flex; align-items:center; gap:8px; font-family:var(--font-data); font-size:12px;
+  letter-spacing:.08em; text-transform:uppercase; color:var(--horizon-dark); background:rgba(0,95,158,.08);
+  padding:6px 12px; border-radius:20px; margin-bottom:16px;
+}
+.platform-row h3{ font-size:1.6rem; }
+.platform-row ul{ margin-top:18px; display:grid; gap:10px; }
+.platform-row ul li{ font-size:.95rem; color:var(--graphite); padding-left:20px; position:relative; }
+.platform-row ul li::before{
+  content:''; position:absolute; left:0; top:9px; width:7px; height:7px; border-radius:50%; background:var(--solar);
+}
+.platform-media{
+  position:relative; border-radius: var(--radius-lg); overflow:hidden; aspect-ratio:5/4;
+  background-size:cover; background-position:center;
+}
+.platform-media::before{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(135deg, rgba(0,95,158,.30), rgba(11,14,19,.15));
+  mix-blend-mode:multiply;
+}
+
+
+/* ============================================================================
+   14. CITATIONS / MANIFESTE
+============================================================================ */
+.quote-block{ max-width:820px; }
+.quote-block blockquote{
+  font-family:var(--font-display); font-weight:700; font-size:clamp(1.4rem,2.6vw,2.1rem); line-height:1.4; margin:0;
+}
+
+
+/* ============================================================================
+   15. PILIERS — utilisé sur la page Vision 2050
+============================================================================ */
+.pillar{ display:flex; gap:20px; padding:26px 0; border-top:1px solid rgba(255,255,255,.1); }
+.pillar .idx{ font-family:var(--font-data); font-weight:700; font-size:1.1rem; color:var(--solar-light); min-width:36px; }
+.pillar h4{ color:#fff; font-size:1.05rem; }
+.pillar p{ margin-top:8px; color:rgba(255,255,255,.6); font-size:.94rem; }
+
+.value-pill{ border:1px solid rgba(0,168,107,.22); border-radius: var(--radius-sm); padding:22px 20px; }
+.value-pill h4{ font-size:1.02rem; }
+.value-pill p{ margin-top:8px; font-size:.9rem; color:var(--graphite); }
+
+
+/* ============================================================================
+   16. FORMULAIRE DE CONTACT
+============================================================================ */
+.form-field{ margin-bottom:20px; }
+.form-label{ display:block; font-family:var(--font-display); font-weight:600; font-size:12.5px; letter-spacing:.03em; text-transform:uppercase; color:var(--graphite); margin-bottom:8px; }
+.form-input{
+  width:100%; padding:13px 16px; border-radius:8px; border:1.5px solid rgba(0,168,107,.2);
+  font-family:var(--font-body); font-size:.95rem; background:#fff; transition:border-color .2s ease;
+}
+.form-input:focus{ outline:none; border-color:var(--horizon); }
+.form-error{ display:none; color:#C0392B; font-size:.8rem; margin-top:6px; }
+.form-field.invalid .form-input{ border-color:#C0392B; }
+.form-field.invalid .form-error{ display:block; }
+
+
+/* ============================================================================
+   SPLIT-FEATURE — rangée photo + texte + lien, façon "Visitez FPL"
+   ----------------------------------------------------------------------------
+   Photo nette (pas de duoton ici, contrairement à .photo-card) d'un côté,
+   texte + lien coloré "En savoir plus →" de l'autre. S'alterne naturellement
+   grâce à l'ordre des divs dans le HTML (photo/texte ou texte/photo).
+============================================================================ */
+.split-feature{ display:grid; grid-template-columns:1fr; gap:36px; align-items:center; }
+@media(min-width:900px){ .split-feature{ grid-template-columns:1.1fr 1fr; gap:56px; } }
+.split-feature img, .split-feature .split-img{
+  width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:12px; background-size:cover; background-position:center;
+}
+.split-feature h3{ font-size:1.5rem; }
+.split-feature p{ margin-top:14px; color:var(--graphite); font-size:1rem; line-height:1.7; }
+.split-feature a.split-link{
+  margin-top:16px; display:inline-flex; align-items:center; gap:6px;
+  font-family:var(--font-display); font-weight:700; font-size:.92rem; color:var(--horizon);
+}
+.split-feature a.split-link:hover{ color:var(--horizon-dark); gap:10px; }
+.split-feature a.split-link svg{ width:15px; height:15px; transition:transform .2s ease; }
+
+/* ============================================================================
+   FACT-GRID — grille d'icônes blanches directement sur fond marine
+   ----------------------------------------------------------------------------
+   Pas de badge/carte autour de l'icône ici (volontairement plus sobre) :
+   l'icône blanche et le texte reposent directement sur le fond sombre,
+   comme la section "Nous produisons et exploitons toutes les formes d'énergie".
+============================================================================ */
+.fact-grid{ display:grid; grid-template-columns:1fr; gap:32px 48px; }
+@media(min-width:700px){ .fact-grid{ grid-template-columns:1fr 1fr; } }
+.fact-item{ display:flex; gap:18px; align-items:flex-start; }
+.fact-item svg{ width:34px; height:34px; color:#fff; flex-shrink:0; margin-top:2px; }
+.fact-item p{ font-family:var(--font-display); font-weight:600; font-size:1.02rem; color:#fff; line-height:1.4; }
+
+/* ============================================================================
+   ACTUALITÉS — grille de cartes (image + titre + résumé + lien)
+============================================================================ */
+.news-card{
+  background:#fff; border-radius: var(--radius-md); overflow:hidden;
+  border:1px solid rgba(0,168,107,.10); box-shadow:0 1px 2px rgba(0,168,107,.05);
+  transition:transform .3s ease, box-shadow .3s ease; display:flex; flex-direction:column;
+}
+.news-card:hover{ transform:translateY(-5px); box-shadow:0 22px 44px -22px rgba(11,14,19,.28); }
+.news-photo{ aspect-ratio:4/3; background-size:cover; background-position:center; position:relative; }
+.news-photo::after{ content:''; position:absolute; inset:0; background:linear-gradient(135deg, rgba(0,95,158,.16), rgba(11,14,19,.10)); mix-blend-mode:multiply; }
+.news-card .news-body{ padding:20px 22px 24px; display:flex; flex-direction:column; flex:1; }
+.news-card .news-date{ font-family:var(--font-data); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--horizon-dark); }
+.news-card h3{ margin-top:8px; font-size:1.02rem; line-height:1.35; }
+.news-card p{ margin-top:10px; font-size:.87rem; color:var(--graphite); line-height:1.55; flex:1; }
+.news-card .news-link{ margin-top:14px; font-family:var(--font-display); font-weight:700; font-size:.82rem; color:var(--horizon); display:inline-flex; align-items:center; gap:5px; }
+.news-card .news-link:hover{ color:var(--horizon-dark); }
+footer{ background:var(--surface-dark); color:rgba(255,255,255,.6); padding-top:80px; }
+.footer-grid{ display:grid; gap:44px; padding-bottom:56px; border-bottom:1px solid rgba(255,255,255,.08); }
+@media(min-width:800px){ .footer-grid{ grid-template-columns:1.4fr 1fr 1fr 1fr; } }
+.footer-heading{ font-family:var(--font-display); font-weight:700; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:#fff; margin-bottom:16px; }
+.footer-link{ display:block; padding:6px 0; font-size:.9rem; color:rgba(255,255,255,.6); transition:color .2s ease; }
+.footer-link:hover{ color:#fff; }
+.footer-bottom{ display:flex; flex-direction:column; gap:14px; padding:26px 0; font-size:.8rem; }
+@media(min-width:700px){ .footer-bottom{ flex-direction:row; align-items:center; justify-content:space-between; } }
+.footer-bottom a:hover{ color:#fff; }
+
+
+/* ============================================================================
+   COMPOSANT SPÉCIFIQUE À INFRASTRUCTURE™
+   ----------------------------------------------------------------------------
+   18. Bandeau de statut projet (transparence sur le stade d'avancement)
+============================================================================ */
+
+/* ---------- 18. Bandeau de statut projet ----------
+   Encart clair et honnête indiquant que la plateforme est encore en cours
+   de déploiement, avec un renvoi vers la feuille de route du site
+   institutionnel — aucune donnée commerciale ou technique n'est affichée
+   comme acquise tant qu'elle n'est pas confirmée. */
+.status-banner{
+  display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+  background:rgba(242,140,40,.10); border:1px solid rgba(242,140,40,.35);
+  border-radius:12px; padding:16px 20px; margin-top:28px;
+}
+.status-banner .status-dot{
+  width:10px; height:10px; border-radius:50%; background:var(--solar);
+  flex-shrink:0; box-shadow:0 0 0 4px rgba(242,140,40,.18);
+}
+.status-banner p{ font-size:.92rem; color:var(--ink); }
+.status-banner p strong{ color:var(--solar-dark); }
+.status-banner a{ font-family:var(--font-display); font-weight:700; font-size:.85rem; color:var(--horizon); white-space:nowrap; }
+.status-banner a:hover{ color:var(--horizon-dark); }
+
+/* ---------- Étapes numérotées (ex : de la production à la distribution) ---------- */
+.step-row{ display:flex; gap:18px; align-items:flex-start; }
+.step-row .step-num{
+  width:40px; height:40px; border-radius:var(--radius-sm); background:var(--horizon); color:#fff;
+  display:grid; place-items:center; font-family:var(--font-data); font-weight:700; flex-shrink:0;
+}
+
+.step-row h4{ font-size:1rem; }
+.step-row p{ margin-top:4px; font-size:.9rem; color:var(--graphite); }
+
+/* ============================================================================
+   ACCESSIBILITÉ — contour de focus visible au clavier
+============================================================================ */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible{
+  outline:2px solid var(--solar); outline-offset:2px;
+}
+.group-menu{position:relative;color:#c9d7e0;font:600 10px var(--head);letter-spacing:.07em;text-transform:uppercase;z-index:30}.group-menu summary{cursor:pointer;list-style:none;white-space:nowrap;padding:10px 0}.group-menu summary::-webkit-details-marker{display:none}.group-menu-panel{position:absolute;top:42px;right:0;width:290px;padding:8px;background:#fff;border:1px solid #dbe4e9;box-shadow:0 18px 45px rgba(0,16,31,.22);color:var(--ink);letter-spacing:0;text-transform:none}.group-menu-panel a,.group-menu-panel .disabled{display:block;padding:12px 13px;border-radius:8px}.group-menu-panel a:hover,.group-menu-panel a.active{background:#e9f6f1}.group-menu-panel strong{display:block;font:700 13px var(--head);color:var(--blue)}.group-menu-panel small{display:block;margin-top:4px;color:#71818d;font:12px/1.35 var(--body)}.group-menu-panel .disabled{opacity:.62}.group-menu-panel em{float:right;color:var(--green);font:600 9px var(--head);text-transform:uppercase;background:#eef8f4;padding:4px 7px;border-radius:12px;font-style:normal}@media(max-width:960px){.group-menu{display:none}}

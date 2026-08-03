@@ -18,6 +18,31 @@
 document.addEventListener('DOMContentLoaded', () => {
 
   /* --------------------------------------------------------------------
+     ACCÈS À LA PLATEFORME SERVICES
+     Services est disponible : on active son entrée dans les sélecteurs
+     desktop et mobile des autres plateformes.
+  -------------------------------------------------------------------- */
+  document.querySelectorAll('.site-switch-item, .mobile-sublinks a').forEach(item => {
+    if (!item.textContent.includes('Services')) return;
+    const servicesUrl = '../services/index.html';
+
+    if (item.matches('a')) {
+      item.href = servicesUrl;
+      item.textContent = 'Services™';
+      item.style.opacity = '';
+      item.classList.remove('disabled');
+      return;
+    }
+
+    const link = document.createElement('a');
+    link.href = servicesUrl;
+    link.className = 'site-switch-item';
+    link.style.textDecoration = 'none';
+    link.innerHTML = item.querySelector('div')?.outerHTML || '<div><p class="name">Services™</p></div>';
+    item.replaceWith(link);
+  });
+
+  /* --------------------------------------------------------------------
      1. ANNÉE AUTOMATIQUE DANS LE PIED DE PAGE
      On repère tous les éléments marqués data-year (il y en a un dans le
      footer de chaque page) et on y insère l'année en cours, pour ne

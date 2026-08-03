@@ -1,0 +1,754 @@
+/* ============================================================================
+   NEXTAFRICA ENERGY SERVICES™ — FEUILLE DE STYLE (style.css)
+   ----------------------------------------------------------------------------
+   Site de plateforme autonome dédié à Services™ (exploitation, maintenance,
+   ingénierie, conseil, Energy-as-a-Service, Academy™). Comme Mobility™ et
+   Infrastructure™, ce site partage les mêmes mécaniques de base (header,
+   méga-menu, sélecteur inter-sites, animations) issues du Brand Book —
+   et reste strictement dans la palette officielle à quatre couleurs du
+   Brand Book (Bleu Horizon, Vert Émeraude, Orange Solaire, Gris Graphite) :
+   aucune teinte inventée. Le Bleu Horizon appartient au Groupe / Mobility™
+   et le Vert Émeraude à Infrastructure™ ; Services™ prend donc le GRIS
+   GRAPHITE comme couleur DOMINANTE (sobriété, expertise technique,
+   professionnalisme humain) et l'ORANGE SOLAIRE comme accent vif — la
+   même couleur d'action (CTA) que le reste de l'écosystème, pour que les
+   boutons restent reconnaissables d'un site à l'autre.
+   L'esthétique est aussi volontairement plus "humaine / conseil" que celle
+   d'Infrastructure™ : coins plus doux (rayons agrandis), badges d'icône
+   circulaires plutôt que carrés, et une trame de fond en anneaux concentriques
+   ("orbit-grid") plutôt que la grille technique d'Infrastructure™ — évoquant
+   le compagnonnage et la transmission de savoir (Academy™) plutôt que le
+   génie civil.
+
+   Sommaire :
+     1. VARIABLES (jetons de design : couleurs, typo, rayons...)
+     2. RESET & BASES (styles de fond communs à tout le HTML)
+     3. UTILITAIRES (petites classes réutilisables : container, eyebrow...)
+     4. SIGNATURE DE MARQUE (tri-barre + trame "orbit-grid")
+     5. ANIMATIONS (apparition au scroll, barre de progression)
+     6. EN-TÊTE / NAVIGATION (header fixe + menu mobile)
+     7. BOUTONS
+     8. HERO (grande bannière photo en haut de chaque page)
+     9. SECTIONS GÉNÉRIQUES (fonds, titres de section)
+    10. CARTES (cards standard, cards sombres, cards photo en duoton)
+    11. ICÔNES (badge rond contenant les pictogrammes SVG)
+    12. GRILLES
+    13. LIGNES "PLATEFORME" (présentation alternée image/texte)
+    14. CITATIONS / MANIFESTE
+    15. PILIERS
+    16. FORMULAIRE DE CONTACT
+    17. PIED DE PAGE
+============================================================================ */
+
+
+/* ============================================================================
+   1. VARIABLES — jetons de design (design tokens)
+============================================================================ */
+:root{
+  /* -- Couleurs institutionnelles (Brand Book — palette officielle, non
+        étendue) -- */
+  --horizon:        #005F9E;  /* Bleu Horizon : Le Groupe / Mobility™ (non utilisé ici) */
+  --horizon-dark:   #003F6B;
+  --horizon-light:  #4FA1D6;
+  --emerald:        #00A86B;  /* Vert Émeraude : Infrastructure™ (non utilisé ici) */
+  --emerald-dark:   #00784C;
+  --solar:          #F28C28;  /* Orange Solaire : accent vif et CTA — commun à tout l'écosystème */
+  --solar-dark:     #D6721A;
+  --solar-light:    #FFB066;
+  --graphite:        #4A4A4A;  /* Gris Graphite : couleur DOMINANTE de ce site (texte courant aussi) */
+  --graphite-deep:   #2E2E2E;  /* Graphite foncé, pour les accents structurels */
+  --graphite-light:  #8A8A8A;
+
+  /* -- Fonds sombres "institutionnels" -- */
+  --ink:            #1A1A1A;
+  --ink-soft:       #1D1D1D;
+  --ink-line:       #333333;
+
+  /* -- Fonds sombres de section : déclinaison neutre du Gris Graphite (et
+        non plus du Bleu Horizon ni du Vert Émeraude), pour donner à
+        Services™ une identité sombre qui lui est propre au sein de
+        l'écosystème — réchauffée par l'accent Orange Solaire. -- */
+  --surface-dark:      #1C1B1A;  /* Fond des sections sombres — graphite-noir chaud */
+  --surface-dark-soft: #302E2C;  /* Fond des cartes sur section sombre */
+  --surface-dark-line: #4A4642;  /* Traits de séparation sur section sombre */
+
+  /* -- Fonds clairs -- */
+  --paper:          #FFFFFF;
+  --paper-soft:     #F5F4F3;   /* légère teinte graphite plutôt que neutre pur */
+
+  /* -- Familles de polices (cf. Brand Book, partie IV.21) -- */
+  --font-display: 'Roboto', sans-serif;
+  --font-body:    'Roboto', sans-serif;
+  --font-data:    'Roboto', sans-serif;
+
+  /* -- Largeur maximale du contenu -- */
+  --container: 1240px;
+
+  /* -- Rayons de coins : agrandis par rapport à Infrastructure™, pour un
+        rendu plus doux / humain, cohérent avec le positionnement
+        "conseil, formation, accompagnement". -- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+/* ============================================================================
+   2. RESET & BASES
+============================================================================ */
+*, *::before, *::after{ box-sizing: border-box; }
+
+html{
+  scroll-behavior: smooth;      /* défilement doux vers les ancres #id     */
+  scroll-padding-top: 100px;    /* évite que le header fixe cache le titre */
+}
+
+body{
+  margin:0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.65;
+  overflow-x: hidden; /* sécurité anti débordement horizontal */
+}
+
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3,h4{ font-family: var(--font-display); margin:0; letter-spacing:-0.01em; }
+p{ margin:0; }
+ul{ margin:0; padding:0; list-style:none; }
+button{ font-family:inherit; cursor:pointer; background:none; border:none; }
+
+
+/* ============================================================================
+   3. UTILITAIRES — petites classes réutilisées sur toutes les pages
+============================================================================ */
+.container{ max-width: var(--container); margin:0 auto; padding:0 24px; }
+@media(min-width:1024px){ .container{ padding:0 40px; } }
+
+.eyebrow{
+  font-family: var(--font-display);
+  font-weight:700;
+  font-size:12.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+
+.text-graphite{ color: var(--graphite); }
+.max-w-prose{ max-width:640px; }
+.mx-auto{ margin-left:auto; margin-right:auto; }
+
+
+/* ============================================================================
+   4. SIGNATURE DE MARQUE — la "tri-barre"
+   ----------------------------------------------------------------------------
+   Élément graphique original du site : il reprend directement les 3 barres
+   colorées du "E" du logo NEXT (bleu / vert / orange). Réutilisé comme
+   séparateur avant chaque titre de section pour une identité cohérente.
+============================================================================ */
+.tri-bar{ display:flex; height:5px; width:64px; border-radius:3px; overflow:hidden; }
+.tri-bar span{ flex:1; }
+.tri-bar span:nth-child(1){ background:var(--solar); }
+.tri-bar span:nth-child(2){ background:var(--solar); }
+.tri-bar span:nth-child(3){ background:var(--solar); }
+.tri-bar.center{ margin:0 auto; }
+.tri-bar.lg{ width:96px; height:6px; }
+
+.section-kicker{ display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+.section-kicker .eyebrow{ color: var(--solar); }
+.bg-ink .section-kicker .eyebrow{ color: var(--solar-light); }
+
+/* Texture "grain" très subtile sur les fonds sombres : donne un rendu
+   premium plutôt qu'un aplat plat. Motif à points (et non à grille), pour
+   une identité plus "humaine / réseau" que la trame technique d'Infrastructure™. */
+.bg-ink{
+  background-color: var(--surface-dark);
+  color:#fff;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(242,140,40,.22), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(46,46,46,.30), transparent 45%),
+    radial-gradient(rgba(255,176,102,.16) 1px, transparent 1.6px);
+  background-size: auto, auto, 26px 26px;
+}
+
+/* Variante "anneaux concentriques" : signature graphique propre à Services™
+   (évoque le réseau, le compagnonnage, la transmission de savoir de
+   l'Academy™), réservée aux sections où l'on veut appuyer le positionnement
+   humain / conseil (hero, bandeaux CTA). Les autres sites du Groupe utilisent
+   une trame différente (grille technique pour Infrastructure™, par exemple). */
+.orbit-grid{
+  background-image:
+    repeating-radial-gradient(circle at 82% 20%, rgba(255,176,102,.16) 0, rgba(255,176,102,.16) 1px, transparent 1px, transparent 34px),
+    repeating-radial-gradient(circle at 10% 90%, rgba(255,176,102,.12) 0, rgba(255,176,102,.12) 1px, transparent 1px, transparent 44px);
+}
+
+
+/* ============================================================================
+   5. ANIMATIONS
+============================================================================ */
+#scroll-progress{
+  position:fixed; top:0; left:0; height:3px; width:0%; z-index:200;
+  background:linear-gradient(90deg, var(--solar), var(--solar), var(--solar));
+  transition:width .1s linear;
+}
+
+.reveal{ opacity:0; transform:translateY(10px); transition:opacity .5s ease, transform .5s ease; }
+.reveal.in{ opacity:1; transform:none; }
+/* Filet de sécurité : si le JS ne se charge pas ou si l'observateur ne se
+   déclenche pas pour une raison quelconque, le contenu redevient visible
+   après un court délai — jamais de section vide en cas de souci technique. */
+@keyframes reveal-fallback{ to{ opacity:1; transform:none; } }
+.reveal{ animation: reveal-fallback 0s ease-in 1.2s forwards; }
+@media (prefers-reduced-motion: reduce){
+  .reveal{ opacity:1; transform:none; transition:none; animation:none; }
+}
+
+
+/* ============================================================================
+   6. EN-TÊTE / NAVIGATION
+============================================================================ */
+#site-header{
+  position:fixed; inset:0 0 auto 0; z-index:100;
+  transition: background-color .35s ease, box-shadow .35s ease, border-color .35s ease;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  /* Fond toujours semi-opaque dès le chargement : garantit que le logo (et
+     le texte de nav) restent lisibles sur n'importe quelle photo de hero,
+     au lieu de dépendre de la luminosité de l'image du moment. */
+  background: rgba(28,27,26,.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+#site-header.scrolled{
+  background: rgba(28,27,26,.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-color: rgba(255,255,255,.1);
+  box-shadow: 0 8px 30px rgba(0,0,0,.25);
+}
+
+.header-inner{
+  max-width: var(--container); margin:0 auto; padding:0 24px;
+  height:96px; display:flex; align-items:center; justify-content:space-between;
+}
+@media(min-width:1024px){ .header-inner{ padding:0 40px; } }
+
+/* ============================================================================
+   LOGO (marque) — utilisé dans le header et le footer
+   ----------------------------------------------------------------------------
+   Le fichier logo-original.png est la version COMPLÈTE du logo (toutes les
+   couleurs de la charte : bleu Horizon, vert Émeraude, orange Solaire) sur
+   son fond blanc d'origine — c'est la version demandée par le client, plutôt
+   qu'une version monochrome blanche.
+   Comme ce fichier a un fond blanc plein (pas transparent), on l'enveloppe
+   dans une "chip" (.brand-chip) : un petit encart blanc à coins arrondis,
+   qui isole proprement le logo du fond sombre du header/footer et évite
+   un rectangle blanc "brut" qui collerait mal au design. C'est cette chip,
+   et non le logo lui-même, qui porte l'arrondi et l'ombre légère.
+============================================================================ */
+.brand{ display:flex; align-items:center; gap:10px; }
+.brand-chip{
+  display:flex; align-items:center; justify-content:center;
+  background:#fff; border-radius:12px; padding:8px 14px;
+  box-shadow:0 4px 14px -4px rgba(28,27,26,.35);
+}
+.brand img{ height:52px; width:auto; display:block; }
+
+.main-nav{ display:none; align-items:center; gap:22px; }
+@media(min-width:1080px){ .main-nav{ display:flex; } }
+.main-nav a{
+  font-family:var(--font-display); font-weight:600; font-size:13px;
+  letter-spacing:.04em; text-transform:uppercase; color:rgba(255,255,255,.78);
+  padding:6px 0; position:relative; transition:color .2s ease;
+}
+.main-nav a:hover, .main-nav a.active{ color:#fff; }
+.main-nav a::after{
+  content:''; position:absolute; left:0; right:0; bottom:-8px; height:2px;
+  background:var(--solar); transform:scaleX(0); transform-origin:left;
+  transition:transform .25s ease;
+}
+.main-nav a:hover::after, .main-nav a.active::after{ transform:scaleX(1); }
+
+.header-cta{ display:none; }
+@media(min-width:1300px){ .header-cta{ display:flex; align-items:center; gap:18px; } }
+
+/* ============================================================================
+   MÉGA-MENU — panneau déroulant au survol (desktop) / clic (mobile)
+   ----------------------------------------------------------------------------
+   Chaque item de nav portant la classe .has-mega peut ouvrir un panneau
+   .mega-panel contenant une description + des sous-liens. Couleurs dérivées
+   du bleu/vert de marque (pas de gris neutre) pour rester "on-brand".
+============================================================================ */
+.nav-item{ position:relative; }
+.mega-panel{
+  position:absolute; top:calc(100% + 18px); left:50%; transform:translateX(-50%) translateY(8px);
+  width:480px; background:#fff; border-radius:14px; padding:0;
+  box-shadow:0 30px 60px -24px rgba(46,46,46,.35); border:1px solid rgba(242,140,40,.10);
+  opacity:0; visibility:hidden; transition:opacity .22s ease, transform .22s ease, visibility .22s;
+  z-index:150; display:grid; grid-template-columns:1fr 1fr; overflow:hidden;
+}
+.nav-item.open .mega-panel,
+.nav-item:hover .mega-panel{ opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
+/* Colonne gauche : contexte + CTA, sur fond légèrement teinté (isolée, comme un encart) */
+.mega-col-left{ background:var(--paper-soft); padding:26px 24px; border-right:1px solid rgba(242,140,40,.12); }
+.mega-panel .mega-eyebrow{ font-family:var(--font-display); font-weight:700; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--solar-dark); }
+.mega-panel p.mega-desc{ margin-top:8px; font-size:.86rem; line-height:1.55; color:var(--graphite); }
+.mega-panel a.mega-cta{
+  display:inline-flex; margin-top:16px; font-family:var(--font-display); font-weight:700; font-size:11.5px;
+  color:#fff; background:var(--solar); padding:9px 16px; border-radius:7px; letter-spacing:.03em;
+}
+.mega-panel a.mega-cta:hover{ background:var(--solar-dark); }
+/* Colonne droite : simple liste de sous-liens, sur fond blanc */
+.mega-col-right{ padding:26px 22px; display:flex; flex-direction:column; justify-content:center; gap:4px; }
+.mega-col-right .mega-sublabel{ font-family:var(--font-data); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--graphite-light, #8A8A8A); margin-bottom:8px; }
+.mega-col-right a{ font-size:.92rem; font-weight:600; color:var(--ink); padding:8px 0; }
+.mega-col-right a:hover{ color:var(--solar); }
+
+/* ============================================================================
+   SÉLECTEUR INTER-SITES — "Sites du Groupe"
+   ----------------------------------------------------------------------------
+   Composant placé entre le logo et la navigation. Liste les 6 sites du
+   Groupe ; les 5 sites de plateformes non encore développés apparaissent
+   désactivés ("Bientôt disponible"), teinte émeraude très douce (pas grise).
+============================================================================ */
+.site-switch{ position:relative; margin-right:8px; display:none; }
+@media(min-width:1080px){ .site-switch{ display:block; } }
+.site-switch-btn{
+  display:flex; align-items:center; gap:7px; font-family:var(--font-display); font-weight:600; font-size:12px;
+  letter-spacing:.03em; text-transform:uppercase; color:rgba(255,255,255,.85);
+  padding:9px 14px; border-radius:20px; border:1px solid rgba(255,255,255,.25);
+  transition:border-color .2s ease, background-color .2s ease;
+}
+.site-switch-btn:hover, .site-switch.open .site-switch-btn{ border-color:var(--solar-light); background:rgba(242,140,40,.08); }
+.site-switch-btn svg{ width:13px; height:13px; transition:transform .2s ease; }
+.site-switch.open .site-switch-btn svg{ transform:rotate(180deg); }
+.site-switch-panel{
+  position:absolute; top:calc(100% + 14px); left:0; width:300px; background:#fff; border-radius:14px;
+  padding:10px; box-shadow:0 30px 60px -24px rgba(46,46,46,.35); border:1px solid rgba(242,140,40,.10);
+  opacity:0; visibility:hidden; transform:translateY(8px); transition:opacity .2s ease, transform .2s ease, visibility .2s;
+  z-index:150;
+}
+.site-switch.open .site-switch-panel{ opacity:1; visibility:visible; transform:none; }
+.site-switch-item{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:11px 12px; border-radius:9px; }
+.site-switch-item.active{ background:rgba(242,140,40,.08); }
+.site-switch-item .name{ font-family:var(--font-display); font-weight:700; font-size:.87rem; color:var(--ink); }
+.site-switch-item .desc{ font-size:.74rem; color:var(--graphite); margin-top:2px; }
+.site-switch-item.active .name{ color:var(--solar); }
+.site-switch-item.active::after{ content:'●'; color:var(--solar); font-size:10px; }
+.site-switch-item.disabled{ opacity:.55; cursor:default; }
+.site-switch-item.disabled .badge{
+  font-family:var(--font-data); font-size:9.5px; letter-spacing:.04em; text-transform:uppercase;
+  color:var(--solar-dark); background:rgba(242,140,40,.12); padding:2px 8px; border-radius:10px; white-space:nowrap;
+}
+.site-switch-item:not(.disabled):hover{ background:rgba(242,140,40,.06); }
+
+.burger{ display:grid; place-items:center; width:42px; height:42px; color:#fff; }
+@media(min-width:1080px){ .burger{ display:none; } }
+
+#mobile-menu{
+  position:fixed; top:96px; left:0; right:0; bottom:0; background:var(--surface-dark);
+  transform:translateX(100%); transition:transform .35s ease; overflow-y:auto; z-index:99;
+}
+#mobile-menu.open{ transform:translateX(0); }
+#mobile-menu nav{ display:flex; flex-direction:column; padding:28px 24px 60px; gap:2px; }
+#mobile-menu a{
+  font-family:var(--font-display); font-weight:600; font-size:15px; text-transform:uppercase;
+  letter-spacing:.03em; color:rgba(255,255,255,.85); padding:16px 4px; border-bottom:1px solid rgba(255,255,255,.08);
+}
+#mobile-menu a.active{ color:var(--solar); }
+
+/* Accordéon mobile pour les sous-liens (remplace le méga-menu flottant) */
+.mobile-nav-item{ border-bottom:1px solid rgba(255,255,255,.08); }
+.mobile-nav-item .mobile-nav-head{
+  display:flex; align-items:center; justify-content:space-between; padding:16px 4px;
+  font-family:var(--font-display); font-weight:600; font-size:15px; text-transform:uppercase;
+  letter-spacing:.03em; color:rgba(255,255,255,.85);
+}
+.mobile-nav-item .mobile-nav-head svg{ width:16px; height:16px; transition:transform .2s ease; color:var(--solar-light); }
+.mobile-nav-item.open .mobile-nav-head svg{ transform:rotate(180deg); }
+.mobile-sublinks{ max-height:0; overflow:hidden; transition:max-height .25s ease; padding-left:6px; }
+.mobile-nav-item.open .mobile-sublinks{ max-height:400px; padding-bottom:14px; }
+.mobile-sublinks a{ display:block; padding:9px 4px; font-size:.86rem; color:rgba(255,255,255,.6); text-transform:none; letter-spacing:0; font-weight:500; }
+.mobile-sublinks a:hover{ color:var(--solar-light); }
+
+
+/* ============================================================================
+   7. BOUTONS
+============================================================================ */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  font-family:var(--font-display); font-weight:700; font-size:13.5px; letter-spacing:.03em;
+  padding:15px 28px; border-radius:8px; border:1px solid transparent;
+  transition:transform .25s ease, box-shadow .25s ease, background-color .25s ease, border-color .25s ease;
+  white-space:nowrap;
+}
+.btn-solar{ background:var(--solar); color:#fff; box-shadow:0 10px 26px -8px rgba(242,140,40,.55); }
+.btn-solar:hover{ background:var(--solar-dark); transform:translateY(-2px); }
+.btn-ghost{ color:#fff; border-color:rgba(255,255,255,.35); }
+.btn-ghost:hover{ border-color:#fff; background:rgba(255,255,255,.06); transform:translateY(-2px); }
+.btn-outline-ink{ color:var(--ink); border-color:rgba(242,140,40,.35); }
+.btn-outline-ink:hover{ border-color:var(--solar); background:rgba(242,140,40,.05); }
+
+
+/* ============================================================================
+   8. HERO — grande bannière photo en tête de chaque page
+   ----------------------------------------------------------------------------
+   Refonte inspirée de la structure NextEra : au lieu d'un dégradé plein écran
+   qui assombrit toute la photo, le texte repose désormais dans une "boîte"
+   semi-opaque (bleu-marine translucide) posée SUR la photo — la photo reste
+   lisible tout autour, seul le texte a un fond dédié pour sa lisibilité.
+============================================================================ */
+.page-hero{
+  position:relative; min-height:78vh; display:flex; align-items:center;
+  background-size:cover; background-position:center; color:#fff; overflow:hidden;
+}
+.page-hero.short{ min-height:52vh; }
+
+/* Léger voile vert-noir sur toute la photo (garde les couleurs de marque
+   perceptibles même là où il n'y a pas de boîte de texte) */
+.page-hero::before{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(160deg, rgba(46,46,46,.28), rgba(28,27,26,.38));
+  mix-blend-mode:multiply;
+}
+/* Trame en anneaux concentriques superposée à la photo — signature visuelle
+   propre à Services™, absente des autres sites du Groupe. */
+.page-hero::after{
+  content:''; position:absolute; inset:0;
+  background-image:
+    repeating-radial-gradient(circle at 88% 15%, rgba(255,176,102,.14) 0, rgba(255,176,102,.14) 1px, transparent 1px, transparent 40px);
+  mask-image: linear-gradient(180deg, rgba(0,0,0,.9) 0%, transparent 75%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.9) 0%, transparent 75%);
+}
+.page-hero .hero-content{ position:relative; z-index:2; padding:150px 0 64px; width:100%; }
+
+/* La boîte translucide qui porte le texte — accent Orange Solaire sur fond
+   graphite, coin arrondi généreux, pour marquer l'identité propre à Services™. */
+.hero-textbox{
+  background:rgba(28,27,26,.66); backdrop-filter:blur(2px); -webkit-backdrop-filter:blur(2px);
+  border-left:4px solid var(--solar-light); padding:38px 42px; max-width:660px; border-radius:0 16px 16px 0;
+}
+.page-hero.short .hero-textbox{ padding:30px 36px; }
+.page-hero h1{ font-size:clamp(2rem,4.2vw,3.2rem); line-height:1.12; font-weight:800; }
+.page-hero p.lead{ margin-top:20px; max-width:560px; font-size:1.05rem; color:rgba(255,255,255,.88); line-height:1.7; }
+.crumb{ font-family:var(--font-data); font-size:12.5px; color:rgba(255,255,255,.7); letter-spacing:.05em; }
+
+
+/* ============================================================================
+   9. SECTIONS GÉNÉRIQUES
+============================================================================ */
+section{ position:relative; }
+.section-pad{ padding:96px 0; }
+@media(min-width:1024px){ .section-pad{ padding:132px 0; } }
+.section-pad-sm{ padding:72px 0; }
+.bg-paper-soft{
+  background-color: var(--paper-soft);
+  background-image:
+    radial-gradient(circle at 8% 8%, rgba(74,74,74,.05), transparent 40%),
+    radial-gradient(circle at 92% 92%, rgba(242,140,40,.06), transparent 40%);
+}
+
+h2.section-title{ font-size:clamp(1.7rem,3.4vw,2.6rem); font-weight:800; line-height:1.15; }
+
+/* ============================================================================
+   TERM-GRID — liste de mots-clés séparés par un tiret, rangée en colonnes
+   ----------------------------------------------------------------------------
+   Remplace une phrase à virgules (ex. "Raison d'être, vision, mission,
+   ambition.") par une rangée d'items courts, chacun précédé d'un tiret "—"
+   de la couleur de marque, répartis en 2 colonnes sur mobile et 4 colonnes
+   à partir du format tablette large — demandé pour la section "Ce qui nous
+   définit" de la page Notre Équipe, mais réutilisable ailleurs si besoin.
+============================================================================ */
+.term-grid{
+  display:grid; grid-template-columns:repeat(2,1fr); gap:14px 28px;
+  margin-top:22px;
+}
+@media(min-width:820px){
+  .term-grid{ grid-template-columns:repeat(4,1fr); }
+}
+.term-grid .term-item{
+  display:flex; align-items:baseline; gap:10px;
+  font-family:var(--font-display); font-weight:700; font-size:1.02rem; color:var(--ink);
+}
+/* Le tiret lui-même : un petit trait horizontal coloré, pas juste le
+   caractère typographique "—", pour un rendu plus graphique et net */
+.term-grid .term-item::before{
+  content:''; display:inline-block; width:16px; height:2px; flex-shrink:0;
+  background:var(--solar); border-radius:2px;
+}
+/* Variante sur fond sombre (si ce composant est utilisé dans une section
+   .bg-ink) : texte blanc, tiret en orange clair pour rester visible */
+.bg-ink .term-grid .term-item{ color:#fff; }
+.bg-ink .term-grid .term-item::before{ background:var(--solar-light); }
+
+
+/* ============================================================================
+   10. CARTES
+============================================================================ */
+.card{
+  background:#fff; border-radius: var(--radius-md); padding:34px 28px;
+  border:1px solid rgba(242,140,40,.12); box-shadow:0 1px 2px rgba(242,140,40,.05);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.card:hover{ transform:translateY(-5px); box-shadow:0 22px 44px -22px rgba(28,27,26,.28); }
+.card .num{ font-family:var(--font-data); font-size:13px; color:var(--solar-dark); letter-spacing:.08em; font-weight:600; }
+.card h3{ margin-top:14px; font-size:1.15rem; }
+.card p{ margin-top:10px; color:var(--graphite); font-size:.96rem; }
+
+/* Variante de carte avec photo en tête (utilisée pour les 9 fonctions du Hub) :
+   la photo occupe le haut de la carte en pleine largeur, coins arrondis
+   assortis à la carte, contenu (icône/titre/texte) en dessous avec son
+   padding habituel. */
+.card.card-photo{ padding:0; overflow:hidden; }
+.card.card-photo .card-photo-img{
+  width:100%; aspect-ratio:16/10; background-size:cover; background-position:center;
+}
+.card.card-photo .card-photo-body{ padding:24px 26px 28px; }
+.card.card-photo .icon-badge{ margin-bottom:14px; }
+
+/* Variante "fiche technique" héritée du système commun : accent supérieur
+   plein largeur au lieu de l'icône centrée. Peu utilisée sur ce site — les
+   cartes Services™ gardent leurs badges circulaires — mais conservée pour
+   compatibilité avec le reste de l'écosystème. */
+.card.card-spec{ border-top:3px solid var(--solar); border-radius: 0 0 var(--radius-sm) var(--radius-sm); padding-top:26px; }
+.card.card-spec .icon-badge{ border-radius:50%; }
+
+.dark-card{
+  background:var(--surface-dark-soft); border:1px solid var(--surface-dark-line); border-radius: var(--radius-md);
+  padding:32px 28px; color:#fff; transition:transform .3s ease, border-color .3s ease;
+}
+.dark-card:hover{ transform:translateY(-4px); border-color:rgba(242,140,40,.35); }
+.dark-card p{ color:rgba(255,255,255,.65); }
+
+/* Carte photo en "duoton" : la photo est légèrement teintée en bleu marine
+   puis assombrie en bas, afin que toutes les photographies du site
+   partagent la même signature colorimétrique. */
+.photo-card{
+  border-radius: var(--radius-lg); overflow:hidden; position:relative; aspect-ratio:4/3;
+  background-size:cover; background-position:center;
+}
+.photo-card::before{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(135deg, rgba(46,46,46,.35), rgba(28,27,26,.25));
+  mix-blend-mode:multiply;
+}
+.photo-card::after{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(28,27,26,0) 35%, rgba(28,27,26,.9) 100%);
+}
+.photo-card .label{ position:absolute; left:0; right:0; bottom:0; padding:22px; z-index:2; color:#fff; }
+.photo-card .label .eyebrow{ color:var(--solar-light); }
+.photo-card .label h3{ margin-top:6px; font-size:1.15rem; color:#fff; }
+
+
+/* ============================================================================
+   11. ICÔNES — badges ronds contenant les pictogrammes SVG
+   ----------------------------------------------------------------------------
+   Plutôt que d'illustrer les concepts abstraits (Excellence, Innovation...)
+   avec des photos génériques, on utilise des pictogrammes dessinés sur
+   mesure : plus sobre, plus "premium", cohérent avec les couleurs de marque.
+============================================================================ */
+.icon-badge{
+  width:52px; height:52px; border-radius:50%; display:grid; place-items:center;
+  background:linear-gradient(135deg, rgba(74,74,74,.12), rgba(242,140,40,.12));
+  color:var(--solar); margin-bottom:18px; flex-shrink:0;
+}
+.bg-ink .icon-badge{ background:linear-gradient(135deg, rgba(74,74,74,.22), rgba(242,140,40,.16)); color:var(--solar-light); }
+.icon-badge svg{ width:26px; height:26px; }
+
+
+/* ============================================================================
+   12. GRILLES
+============================================================================ */
+.grid{ display:grid; gap:24px; }
+.grid-2{ grid-template-columns:1fr; }
+.grid-3{ grid-template-columns:1fr; }
+.grid-4{ grid-template-columns:repeat(2,1fr); }
+.grid-5{ grid-template-columns:repeat(2,1fr); }
+@media(min-width:720px){
+  .grid-2{ grid-template-columns:1fr 1fr; }
+  .grid-3{ grid-template-columns:repeat(2,1fr); }
+  .grid-4{ grid-template-columns:repeat(2,1fr); }
+}
+@media(min-width:1024px){
+  .grid-3{ grid-template-columns:repeat(3,1fr); }
+  .grid-4{ grid-template-columns:repeat(4,1fr); }
+  .grid-5{ grid-template-columns:repeat(5,1fr); }
+}
+
+.stat .n{ font-family:var(--font-data); font-weight:700; font-size:2.4rem; color:var(--solar); line-height:1; }
+.bg-ink .stat .n{ color:var(--solar-light); }
+.stat .l{ margin-top:8px; font-size:.85rem; color:var(--graphite); letter-spacing:.02em; }
+.bg-ink .stat .l{ color:rgba(255,255,255,.6); }
+
+
+/* ============================================================================
+   13. LIGNES "PLATEFORME" — présentation alternée photo / texte
+============================================================================ */
+.platform-row{
+  display:grid; grid-template-columns:1fr; gap:32px; align-items:center;
+  padding:52px 0; border-top:1px solid rgba(242,140,40,.15);
+}
+@media(min-width:900px){ .platform-row{ grid-template-columns: 1.1fr 1fr; gap:60px; } }
+.platform-row:last-child{ border-bottom:1px solid rgba(242,140,40,.15); }
+.platform-row .tag{
+  display:inline-flex; align-items:center; gap:8px; font-family:var(--font-data); font-size:12px;
+  letter-spacing:.08em; text-transform:uppercase; color:var(--solar-dark); background:rgba(242,140,40,.08);
+  padding:6px 12px; border-radius:20px; margin-bottom:16px;
+}
+.platform-row h3{ font-size:1.6rem; }
+.platform-row ul{ margin-top:18px; display:grid; gap:10px; }
+.platform-row ul li{ font-size:.95rem; color:var(--graphite); padding-left:20px; position:relative; }
+.platform-row ul li::before{
+  content:''; position:absolute; left:0; top:9px; width:7px; height:7px; border-radius:50%; background:var(--solar);
+}
+.platform-media{
+  position:relative; border-radius: var(--radius-lg); overflow:hidden; aspect-ratio:5/4;
+  background-size:cover; background-position:center;
+}
+.platform-media::before{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(135deg, rgba(74,74,74,.30), rgba(28,27,26,.15));
+  mix-blend-mode:multiply;
+}
+
+
+/* ============================================================================
+   14. CITATIONS / MANIFESTE
+============================================================================ */
+.quote-block{ max-width:820px; }
+.quote-block blockquote{
+  font-family:var(--font-display); font-weight:700; font-size:clamp(1.4rem,2.6vw,2.1rem); line-height:1.4; margin:0;
+}
+
+
+/* ============================================================================
+   15. PILIERS — utilisé sur la page Vision 2050
+============================================================================ */
+.pillar{ display:flex; gap:20px; padding:26px 0; border-top:1px solid rgba(255,255,255,.1); }
+.pillar .idx{ font-family:var(--font-data); font-weight:700; font-size:1.1rem; color:var(--solar-light); min-width:36px; }
+.pillar h4{ color:#fff; font-size:1.05rem; }
+.pillar p{ margin-top:8px; color:rgba(255,255,255,.6); font-size:.94rem; }
+
+.value-pill{ border:1px solid rgba(242,140,40,.22); border-radius: var(--radius-sm); padding:22px 20px; }
+.value-pill h4{ font-size:1.02rem; }
+.value-pill p{ margin-top:8px; font-size:.9rem; color:var(--graphite); }
+
+
+/* ============================================================================
+   16. FORMULAIRE DE CONTACT
+============================================================================ */
+.form-field{ margin-bottom:20px; }
+.form-label{ display:block; font-family:var(--font-display); font-weight:600; font-size:12.5px; letter-spacing:.03em; text-transform:uppercase; color:var(--graphite); margin-bottom:8px; }
+.form-input{
+  width:100%; padding:13px 16px; border-radius:8px; border:1.5px solid rgba(242,140,40,.2);
+  font-family:var(--font-body); font-size:.95rem; background:#fff; transition:border-color .2s ease;
+}
+.form-input:focus{ outline:none; border-color:var(--solar); }
+.form-error{ display:none; color:#C0392B; font-size:.8rem; margin-top:6px; }
+.form-field.invalid .form-input{ border-color:#C0392B; }
+.form-field.invalid .form-error{ display:block; }
+
+
+/* ============================================================================
+   SPLIT-FEATURE — rangée photo + texte + lien, façon "Visitez FPL"
+   ----------------------------------------------------------------------------
+   Photo nette (pas de duoton ici, contrairement à .photo-card) d'un côté,
+   texte + lien coloré "En savoir plus →" de l'autre. S'alterne naturellement
+   grâce à l'ordre des divs dans le HTML (photo/texte ou texte/photo).
+============================================================================ */
+.split-feature{ display:grid; grid-template-columns:1fr; gap:36px; align-items:center; }
+@media(min-width:900px){ .split-feature{ grid-template-columns:1.1fr 1fr; gap:56px; } }
+.split-feature img, .split-feature .split-img{
+  width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:12px; background-size:cover; background-position:center;
+}
+.split-feature h3{ font-size:1.5rem; }
+.split-feature p{ margin-top:14px; color:var(--graphite); font-size:1rem; line-height:1.7; }
+.split-feature a.split-link{
+  margin-top:16px; display:inline-flex; align-items:center; gap:6px;
+  font-family:var(--font-display); font-weight:700; font-size:.92rem; color:var(--solar);
+}
+.split-feature a.split-link:hover{ color:var(--solar-dark); gap:10px; }
+.split-feature a.split-link svg{ width:15px; height:15px; transition:transform .2s ease; }
+
+/* ============================================================================
+   FACT-GRID — grille d'icônes blanches directement sur fond marine
+   ----------------------------------------------------------------------------
+   Pas de badge/carte autour de l'icône ici (volontairement plus sobre) :
+   l'icône blanche et le texte reposent directement sur le fond sombre,
+   comme la section "Nous produisons et exploitons toutes les formes d'énergie".
+============================================================================ */
+.fact-grid{ display:grid; grid-template-columns:1fr; gap:32px 48px; }
+@media(min-width:700px){ .fact-grid{ grid-template-columns:1fr 1fr; } }
+.fact-item{ display:flex; gap:18px; align-items:flex-start; }
+.fact-item svg{ width:34px; height:34px; color:#fff; flex-shrink:0; margin-top:2px; }
+.fact-item p{ font-family:var(--font-display); font-weight:600; font-size:1.02rem; color:#fff; line-height:1.4; }
+
+/* ============================================================================
+   ACTUALITÉS — grille de cartes (image + titre + résumé + lien)
+============================================================================ */
+.news-card{
+  background:#fff; border-radius: var(--radius-md); overflow:hidden;
+  border:1px solid rgba(242,140,40,.10); box-shadow:0 1px 2px rgba(242,140,40,.05);
+  transition:transform .3s ease, box-shadow .3s ease; display:flex; flex-direction:column;
+}
+.news-card:hover{ transform:translateY(-5px); box-shadow:0 22px 44px -22px rgba(28,27,26,.28); }
+.news-photo{ aspect-ratio:4/3; background-size:cover; background-position:center; position:relative; }
+.news-photo::after{ content:''; position:absolute; inset:0; background:linear-gradient(135deg, rgba(74,74,74,.16), rgba(28,27,26,.10)); mix-blend-mode:multiply; }
+.news-card .news-body{ padding:20px 22px 24px; display:flex; flex-direction:column; flex:1; }
+.news-card .news-date{ font-family:var(--font-data); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--solar-dark); }
+.news-card h3{ margin-top:8px; font-size:1.02rem; line-height:1.35; }
+.news-card p{ margin-top:10px; font-size:.87rem; color:var(--graphite); line-height:1.55; flex:1; }
+.news-card .news-link{ margin-top:14px; font-family:var(--font-display); font-weight:700; font-size:.82rem; color:var(--solar); display:inline-flex; align-items:center; gap:5px; }
+.news-card .news-link:hover{ color:var(--solar-dark); }
+footer{ background:var(--surface-dark); color:rgba(255,255,255,.6); padding-top:80px; }
+.footer-grid{ display:grid; gap:44px; padding-bottom:56px; border-bottom:1px solid rgba(255,255,255,.08); }
+@media(min-width:800px){ .footer-grid{ grid-template-columns:1.4fr 1fr 1fr 1fr; } }
+.footer-heading{ font-family:var(--font-display); font-weight:700; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:#fff; margin-bottom:16px; }
+.footer-link{ display:block; padding:6px 0; font-size:.9rem; color:rgba(255,255,255,.6); transition:color .2s ease; }
+.footer-link:hover{ color:#fff; }
+.footer-bottom{ display:flex; flex-direction:column; gap:14px; padding:26px 0; font-size:.8rem; }
+@media(min-width:700px){ .footer-bottom{ flex-direction:row; align-items:center; justify-content:space-between; } }
+.footer-bottom a:hover{ color:#fff; }
+
+
+/* ============================================================================
+   COMPOSANT SPÉCIFIQUE À INFRASTRUCTURE™
+   ----------------------------------------------------------------------------
+   18. Bandeau de statut projet (transparence sur le stade d'avancement)
+============================================================================ */
+
+/* ---------- 18. Bandeau de statut projet ----------
+   Encart clair et honnête indiquant que la plateforme est encore en cours
+   de déploiement, avec un renvoi vers la feuille de route du site
+   institutionnel — aucune donnée commerciale ou technique n'est affichée
+   comme acquise tant qu'elle n'est pas confirmée. */
+.status-banner{
+  display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+  background:rgba(242,140,40,.10); border:1px solid rgba(242,140,40,.35);
+  border-radius:12px; padding:16px 20px; margin-top:28px;
+}
+.status-banner .status-dot{
+  width:10px; height:10px; border-radius:50%; background:var(--solar);
+  flex-shrink:0; box-shadow:0 0 0 4px rgba(242,140,40,.18);
+}
+.status-banner p{ font-size:.92rem; color:var(--ink); }
+.status-banner p strong{ color:var(--solar-dark); }
+.status-banner a{ font-family:var(--font-display); font-weight:700; font-size:.85rem; color:var(--solar); white-space:nowrap; }
+.status-banner a:hover{ color:var(--solar-dark); }
+
+/* ---------- Étapes numérotées (ex : de la production à la distribution) ---------- */
+.step-row{ display:flex; gap:18px; align-items:flex-start; }
+.step-row .step-num{
+  width:40px; height:40px; border-radius:var(--radius-sm); background:var(--solar); color:#fff;
+  display:grid; place-items:center; font-family:var(--font-data); font-weight:700; flex-shrink:0;
+}
+
+.step-row h4{ font-size:1rem; }
+.step-row p{ margin-top:4px; font-size:.9rem; color:var(--graphite); }
+
+/* ============================================================================
+   ACCESSIBILITÉ — contour de focus visible au clavier
+============================================================================ */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible{
+  outline:2px solid var(--solar); outline-offset:2px;
+}

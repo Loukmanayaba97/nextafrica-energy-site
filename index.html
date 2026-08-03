@@ -64,12 +64,12 @@
               <p class="desc">NextAfrica ENERGY OS™, IA, IoT</p>
             </div>
           </a>
-          <div class="site-switch-item disabled">
+          <a href="services/index.html" class="site-switch-item" style="text-decoration:none;">
             <div>
               <p class="name">Services™</p>
               <p class="desc">Ingénierie, maintenance, Academy™</p>
-            </div><span class="badge">Bientôt</span>
-          </div>
+            </div>
+          </a>
           <a href="capital/index.html" class="site-switch-item" style="text-decoration:none;">
             <div>
               <p class="name">Capital™</p>
@@ -102,7 +102,23 @@
           </div>
         </div>
 
-        <a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+                <div class="nav-item has-mega">
+                <a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+          <div class="mega-panel">
+            <div class="mega-col-left">
+              <p class="mega-eyebrow">Organisation &amp; talents</p>
+              <p class="mega-desc">Les personnes, les expertises et la culture qui transforment la vision de NextAfrica ENERGY en projets concrets.</p>
+              <a class="mega-cta" href="groupe.html">VOIR NOTRE &Eacute;QUIPE →</a>
+            </div>
+            <div class="mega-col-right">
+              <p class="mega-sublabel">Acc&egrave;s rapide</p>
+              <a href="groupe.html#fondateur-equipe">Direction</a>
+              <a href="groupe.html#expertises">Nos expertises</a>
+              <a href="groupe.html#culture-equipe">Notre culture d&apos;&eacute;quipe</a>
+              <a href="contact.html">Nous contacter</a>
+            </div>
+          </div>
+        </div>
         <a href="investisseurs.html" data-nav>Investisseurs</a>
       </nav>
 
@@ -137,7 +153,15 @@
           <a href="a-propos.html#valeurs">Nos valeurs</a>
           <a href="vision-2050.html">Vision 2050 &amp; feuille de route</a>
         </div>
-      </div><a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+      </div>      <div class="mobile-nav-item">
+        <div class="mobile-nav-head">Notre &Eacute;quipe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+        <div class="mobile-sublinks">
+          <a href="groupe.html">Vue d&apos;ensemble</a>
+          <a href="groupe.html#fondateur-equipe">Direction</a>
+          <a href="groupe.html#expertises">Nos expertises</a>
+          <a href="groupe.html#culture-equipe">Notre culture d&apos;&eacute;quipe</a>
+        </div>
+      </div>
         <a href="investisseurs.html" data-nav>Investisseurs</a>
 
       <div class="mobile-nav-item" style="border-top:2px solid rgba(242,140,40,.3); margin-top:8px; padding-top:4px;">
@@ -148,10 +172,10 @@
         <div class="mobile-sublinks">
           <a href="index.html">Le Groupe (site actuel)</a>
           <a href="mobility/index.html">Mobility™</a>
-          <a href="infrastructure/index.html">Infrastructure™ — bientôt disponible</a>
-          <a href="digital/index.html">Digital™ — bientôt disponible</a>
-          <a href="#" style="opacity:.5;">Services™ — bientôt disponible</a>
-          <a href="capital/index.html">Capital™ — bientôt disponible</a>
+          <a href="infrastructure/index.html">Infrastructure™</a>
+          <a href="digital/index.html">Digital™</a>
+          <a href="services/index.html">Services™ — ingénierie, maintenance &amp; Academy™</a>
+          <a href="capital/index.html">Capital™</a>
         </div>
       </div>
     </nav>
@@ -161,7 +185,7 @@
 
     <!-- ============================== HERO ============================== -->
     <!-- Grande bannière plein écran : photo de Lagos + overlay duoton (CSS) -->
-    <section class="page-hero" style="background-image:url('assets/hero-accueil.jpg');">
+    <section class="page-hero" style="background-image:url('assets/ACCUEIL.png');">
       <div class="container hero-content">
         <div class="hero-textbox reveal">
           <div class="tri-bar lg" style="margin-bottom:22px;"><span></span><span></span><span></span></div>
@@ -171,7 +195,7 @@
           <p class="lead">L'Afrique possède les ressources, les talents et la capacité d'innover pour construire son
             propre avenir énergétique.</p>
           <div style="margin-top:28px; display:flex; flex-wrap:wrap; gap:14px;">
-            <a href="groupe.html" class="btn btn-solar">Découvrir l'écosystème</a>
+            <a href="#plateformes" class="btn btn-solar">Découvrir l'écosystème</a>
             <a href="investisseurs.html" class="btn btn-ghost">Espace investisseurs →</a>
           </div>
         </div>
@@ -190,7 +214,7 @@
               infrastructures intelligentes qui rendent une énergie propre, fiable, accessible et durable disponible
               pour tous — pour améliorer l'accès à l'énergie, renforcer la sécurité énergétique, accompagner la mobilité
               électrique et soutenir le développement économique du continent.</p>
-            <a href="groupe.html" class="btn btn-outline-ink" style="margin-top:28px;">Notre histoire &amp; nos
+            <a href="a-propos.html" class="btn btn-outline-ink" style="margin-top:28px;">Notre histoire &amp; nos
               valeurs</a>
           </div>
           <!-- Photo traitée en duoton via .photo-card (voir style.css §10) -->
@@ -219,7 +243,7 @@
           Production, mobilité, digital, services et financement fonctionnent comme un seul système — chaque activité
           renforce les autres.</p>
 
-        <div class="fact-grid reveal" style="margin-top:48px;">
+        <div id="plateformes" class="fact-grid reveal" style="margin-top:48px;">
           <div class="fact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" />
@@ -246,7 +270,7 @@
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2-2 2.4-2.4Z" />
             </svg>
-            <a href="groupe.html#services" class="fact-link">Services™ — ingénierie, maintenance &amp; NextAfrica ENERGY Academy™</a>
+            <a href="services/index.html" class="fact-link">Services™ — ingénierie, maintenance &amp; NextAfrica ENERGY Academy™</a>
           </div>
           <div class="fact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
               stroke-linecap="round" stroke-linejoin="round">
@@ -264,9 +288,7 @@
           </div>
         </div>
 
-        <div class="reveal" style="margin-top:40px; text-align:center;">
-          <a href="groupe.html" class="btn btn-ghost">Voir l'écosystème en détail →</a>
-        </div>
+
       </div>
     </section>
 
@@ -277,7 +299,7 @@
       <div class="container">
         <div class="split-feature">
           <div class="reveal">
-            <div class="split-img" style="background-image:url('assets/smart hubs.png');">
+            <div class="split-img" style="background-image:url('assets/Nextafrica smart.png');">
             </div>
           </div>
           <div class="reveal">
@@ -462,7 +484,7 @@
         <!-- Colonne 3 : liens "Écosystème" -->
         <div>
           <p class="footer-heading">Écosystème</p>
-          <a href="groupe.html" class="footer-link">Les 5 plateformes</a>
+          <a href="index.html#plateformes" class="footer-link">Les 5 plateformes</a>
           <a href="hubs.html" class="footer-link">Smart Energy Hubs™</a>
           <a href="investisseurs.html" class="footer-link">Investisseurs</a>
         </div>

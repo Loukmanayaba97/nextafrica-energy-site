@@ -64,12 +64,12 @@
               <p class="desc">NextAfrica ENERGY OS™, IA, IoT</p>
             </div>
           </a>
-          <div class="site-switch-item disabled">
+          <a href="services/index.html" class="site-switch-item" style="text-decoration:none;">
             <div>
               <p class="name">Services™</p>
               <p class="desc">Ingénierie, maintenance, Academy™</p>
-            </div><span class="badge">Bientôt</span>
-          </div>
+            </div>
+          </a>
           <a href="capital/index.html" class="site-switch-item" style="text-decoration:none;">
             <div>
               <p class="name">Capital™</p>
@@ -102,12 +102,28 @@
           </div>
         </div>
 
-        <a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+                <div class="nav-item has-mega">
+                <a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+          <div class="mega-panel">
+            <div class="mega-col-left">
+              <p class="mega-eyebrow">Organisation &amp; talents</p>
+              <p class="mega-desc">Les personnes, les expertises et la culture qui transforment la vision de NextAfrica ENERGY en projets concrets.</p>
+              <a class="mega-cta" href="groupe.html">VOIR NOTRE &Eacute;QUIPE →</a>
+            </div>
+            <div class="mega-col-right">
+              <p class="mega-sublabel">Acc&egrave;s rapide</p>
+              <a href="groupe.html#fondateur-equipe">Direction</a>
+              <a href="groupe.html#expertises">Nos expertises</a>
+              <a href="groupe.html#culture-equipe">Notre culture d&apos;&eacute;quipe</a>
+              <a href="contact.html">Nous contacter</a>
+            </div>
+          </div>
+        </div>
         <a href="investisseurs.html" data-nav>Investisseurs</a>
       </nav>
 
       <!-- Bouton d'appel à l'action, visible uniquement en desktop -->
-      <div class="header-cta"><a href="contact.html" class="btn btn-solar">Nous contacter</a></div>
+      <div class="header-cta"><a href="contact.html" class="btn btn-solar">Rejoindre l&apos;&eacute;quipe</a></div>
 
       <!-- Bouton "burger", visible uniquement en mobile -->
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -137,7 +153,15 @@
           <a href="a-propos.html#valeurs">Nos valeurs</a>
           <a href="vision-2050.html">Vision 2050 &amp; feuille de route</a>
         </div>
-      </div><a href="groupe.html" data-nav>Notre &Eacute;quipe</a>
+      </div>      <div class="mobile-nav-item">
+        <div class="mobile-nav-head">Notre &Eacute;quipe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+        <div class="mobile-sublinks">
+          <a href="groupe.html">Vue d&apos;ensemble</a>
+          <a href="groupe.html#fondateur-equipe">Direction</a>
+          <a href="groupe.html#expertises">Nos expertises</a>
+          <a href="groupe.html#culture-equipe">Notre culture d&apos;&eacute;quipe</a>
+        </div>
+      </div>
         <a href="investisseurs.html" data-nav>Investisseurs</a>
 
       <div class="mobile-nav-item" style="border-top:2px solid rgba(242,140,40,.3); margin-top:8px; padding-top:4px;">
@@ -148,17 +172,17 @@
         <div class="mobile-sublinks">
           <a href="index.html">Le Groupe (site actuel)</a>
           <a href="mobility/index.html">Mobility™</a>
-          <a href="infrastructure/index.html">Infrastructure™ — bientôt disponible</a>
-          <a href="digital/index.html">Digital™ — bientôt disponible</a>
-          <a href="#" style="opacity:.5;">Services™ — bientôt disponible</a>
-          <a href="capital/index.html">Capital™ — bientôt disponible</a>
+          <a href="infrastructure/index.html">Infrastructure™</a>
+          <a href="digital/index.html">Digital™</a>
+          <a href="services/index.html">Services™ — ingénierie, maintenance &amp; Academy™</a>
+          <a href="capital/index.html">Capital™</a>
         </div>
       </div>
     </nav>
   </div>
 
     <main>
-    <section class="page-hero short" style="background-image:url(''https://images.pexels.com/photos/3184436/pexels-photo-3184436.jpeg?auto=compress&cs=tinysrgb&w=1920'');">
+    <section class="page-hero short" style="background-image:url('assets/groupe-culture.jpg');">
       <div class="container hero-content">
         <div class="hero-textbox reveal">
           <p class="crumb">Notre &Eacute;quipe</p>
@@ -176,7 +200,7 @@
           <p class="text-graphite" style="margin-top:18px; font-size:1.02rem; line-height:1.75;">Notre organisation r&eacute;unit les comp&eacute;tences n&eacute;cessaires pour transformer une vision &eacute;nerg&eacute;tique en projets concrets : strat&eacute;gie, infrastructures, mobilit&eacute;, digital, financement, exploitation et partenariats.</p>
           <p class="text-graphite" style="margin-top:14px; font-size:1.02rem; line-height:1.75;">Chaque &eacute;quipe travaille au plus pr&egrave;s des r&eacute;alit&eacute;s locales, avec une ambition panafricaine et une culture de responsabilit&eacute;.</p>
         </div>
-        <div class="photo-card reveal" style="background-image:url(''https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1400'');">
+        <div class="photo-card reveal" style="background-image:url('assets/hero-groupe.jpg');">
           <div class="label"><p class="eyebrow">Collaboration</p><h3>Construire ensemble, apprendre ensemble.</h3></div>
         </div>
       </div>
@@ -187,17 +211,21 @@
         <div class="section-kicker reveal"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Direction</span></div>
         <h2 class="section-title reveal" style="max-width:720px;">Une direction proche du terrain et tournée vers l&apos;impact.</h2>
         <div class="grid grid-2" style="margin-top:42px; gap:28px; align-items:stretch;">
-          <article class="card reveal">
-            <div style="display:flex; align-items:center; gap:18px;">
-              <div style="width:76px; height:76px; border-radius:50%; padding:3px; background:linear-gradient(135deg, var(--horizon), var(--emerald)); flex-shrink:0;"><img src="assets/founder-samba-sidibe.jpg" alt="Dr. Samba Sidibe, Fondateur de NextAfrica ENERGY Group" style="width:100%; height:100%; border-radius:50%; object-fit:cover; display:block;"></div>
-              <div><p class="num">Fondateur</p><h3 style="margin-top:4px;">Dr. Samba Sidibe</h3></div>
+          <article class="card reveal founder-card" style="padding:0; overflow:hidden; display:grid; grid-template-columns:36% 64%; align-items:stretch;">
+            <div class="founder-portrait" style="min-height:250px; background-image:linear-gradient(145deg, rgba(0,95,158,.04), rgba(0,168,107,.10)), url('assets/founder-samba-sidibe.jpg'); background-size:cover, cover; background-position:center, 50% 20%; background-repeat:no-repeat;"></div>
+            <div style="padding:30px 32px; display:flex; flex-direction:column; justify-content:center;">
+              <p class="num">Fondateur</p><h3 style="margin-top:7px;">Dr. Samba Sidibe</h3>
+              <p style="margin-top:18px;">Le fondateur porte la vision du Groupe et son ambition de b&acirc;tir une plateforme africaine int&eacute;gr&eacute;e d&apos;infrastructures &eacute;nerg&eacute;tiques intelligentes.</p>
             </div>
-            <p style="margin-top:22px;">Le fondateur porte la vision du Groupe et son ambition de b&acirc;tir une plateforme africaine int&eacute;gr&eacute;e d&apos;infrastructures &eacute;nerg&eacute;tiques intelligentes.</p>
           </article>
           <article class="card reveal">
             <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M4 12h16M12 3c2.5 2.5 4 5.7 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.7-4-9s1.5-6.5 4-9Z"/></svg></div>
             <p class="num">Organisation</p><h3>Une &eacute;quipe qui grandit avec les projets</h3>
             <p>Les responsables de plateformes, experts techniques, op&eacute;rateurs et partenaires se rassemblent autour d&apos;objectifs communs et de standards d&apos;ex&eacute;cution exigeants.</p>
+          </article>
+          <article class="card reveal member-card" style="display:flex; align-items:center; gap:22px;">
+            <div style="width:104px; height:104px; border-radius:18px; flex:0 0 104px; background:url('assets/deborah.jpg') center/cover no-repeat; box-shadow:0 10px 24px rgba(6,52,82,.16);"></div>
+            <div><p class="num">Membre de l&apos;&eacute;quipe</p><h3 style="margin-top:5px;">D&eacute;borah</h3><p style="margin-top:10px;">Une contribution engag&eacute;e au d&eacute;veloppement de l&apos;&eacute;quipe et &agrave; la construction de l&apos;&eacute;cosyst&egrave;me NextAfrica ENERGY.</p></div>
           </article>
         </div>
       </div>
@@ -221,7 +249,7 @@
     <section class="section-pad" id="culture-equipe">
       <div class="container grid grid-2" style="align-items:center; gap:56px;">
         <div class="reveal"><div class="section-kicker"><span class="tri-bar"><span></span><span></span><span></span></span><span class="eyebrow">Notre culture d&apos;&eacute;quipe</span></div><h2 class="section-title">Exigence, collaboration et responsabilit&eacute;.</h2><p class="text-graphite" style="margin-top:18px; font-size:1.02rem; line-height:1.75;">Nous favorisons une organisation apprenante, l&apos;esprit entrepreneurial, l&apos;innovation collaborative, la diversit&eacute; des talents et le respect des personnes.</p><p class="text-graphite" style="margin-top:14px; font-size:1.02rem; line-height:1.75;">La s&eacute;curit&eacute;, l&apos;int&eacute;grit&eacute; et l&apos;excellence op&eacute;rationnelle guident notre mani&egrave;re de travailler.</p></div>
-        <div class="card reveal" style="background:var(--surface-dark); border:none;"><p class="eyebrow" style="color:var(--solar-light);">Rejoindre l&apos;aventure</p><h3 style="color:#fff; margin-top:14px;">Construire l&apos;&eacute;nergie de demain avec nous.</h3><p style="color:rgba(255,255,255,.68); margin-top:12px;">Partenaires, experts et talents africains : &eacute;changeons sur les possibilit&eacute;s de contribuer &agrave; cette ambition.</p><a href="contact.html" class="btn btn-solar" style="margin-top:24px;">Nous contacter</a></div>
+        <div class="card reveal" style="background:var(--surface-dark); border:none;"><p class="eyebrow" style="color:var(--solar-light);">Rejoindre l&apos;aventure</p><h3 style="color:#fff; margin-top:14px;">Construire l&apos;&eacute;nergie de demain avec nous.</h3><p style="color:rgba(255,255,255,.68); margin-top:12px;">Partenaires, experts et talents africains : &eacute;changeons sur les possibilit&eacute;s de contribuer &agrave; cette ambition.</p><a href="contact.html" class="btn btn-solar" style="margin-top:24px;">Rejoindre l&apos;&eacute;quipe</a></div>
       </div>
     </section>
   </main>
@@ -248,7 +276,7 @@
         <!-- Colonne 3 : liens "Écosystème" -->
         <div>
           <p class="footer-heading">Écosystème</p>
-          <a href="groupe.html" class="footer-link">Les 5 plateformes</a>
+          <a href="index.html#plateformes" class="footer-link">Les 5 plateformes</a>
           <a href="hubs.html" class="footer-link">Smart Energy Hubs™</a>
           <a href="investisseurs.html" class="footer-link">Investisseurs</a>
         </div>
