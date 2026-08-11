@@ -226,7 +226,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* --------------------------------------------------------------------
-     9. SÉLECTEUR INTER-SITES — "Sites du Groupe"
+     9. SÉLECTEUR INTER-SITES — "Domaines d'activité"
      Ouverture/fermeture au clic, fermeture si clic en dehors du composant.
   -------------------------------------------------------------------- */
   const siteSwitch = document.getElementById('site-switch');

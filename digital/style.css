@@ -254,6 +254,9 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
 }
 .brand img{ height:52px; width:auto; display:block; }
 
+.footer-grid .brand-chip{ background:transparent; border-radius:0; padding:0; box-shadow:none; }
+.footer-grid .brand-chip img{ height:60px !important; width:auto; filter:brightness(0) invert(1); }
+
 .main-nav{ display:none; align-items:center; gap:22px; }
 @media(min-width:1080px){ .main-nav{ display:flex; } }
 .main-nav a{
@@ -305,7 +308,7 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
 .mega-col-right a:hover{ color:var(--horizon); }
 
 /* ============================================================================
-   SÉLECTEUR INTER-SITES — "Sites du Groupe"
+   SÉLECTEUR INTER-SITES — "Domaines d'activité"
    ----------------------------------------------------------------------------
    Composant placé entre le logo et la navigation. Liste les 6 sites du
    Groupe ; les 5 sites de plateformes non encore développés apparaissent

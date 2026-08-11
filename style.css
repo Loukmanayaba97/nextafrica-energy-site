@@ -217,12 +217,22 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
   box-shadow:none;
   border:0;
 }
+.founder-avatar-frame{
+  width:84px; height:84px; border-radius:50%; padding:3px;
+  background:linear-gradient(135deg, var(--horizon), var(--emerald));
+  flex-shrink:0;
+  overflow:hidden;
+}
+.founder-avatar{
+  width:100%; height:100%; border-radius:50%; object-fit:cover;
+  object-position:50% 30%; display:block;
+}
 .brand img{ height:48px; width:auto; display:block; filter:drop-shadow(0 5px 12px rgba(0,63,107,.16)); }
 
 
 /* Le logo du pied de page doit rester lisible sur le fond sombre. */
-.footer-grid .brand-chip{ min-width:132px; min-height:78px; padding:12px 18px; background:#fff; border-radius:16px; box-shadow:0 12px 28px -12px rgba(0,0,0,.55); }
-.footer-grid .brand-chip img{ height:60px !important; width:auto; }
+.footer-grid .brand-chip{ min-width:132px; min-height:78px; padding:0; background:transparent; border-radius:0; box-shadow:none; }
+.footer-grid .brand-chip img{ height:60px !important; width:auto; filter:brightness(0) invert(1); }
 .main-nav{ display:none; align-items:center; gap:18px; flex:1 1 auto; justify-content:center; min-width:0; }
 @media(min-width:1080px){ .main-nav{ display:flex; } }
 .main-nav a{
@@ -292,13 +302,13 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
 .mega-col-right a:hover{ color:var(--horizon); }
 
 /* ============================================================================
-   SÉLECTEUR INTER-SITES — "Sites du Groupe"
+   SÉLECTEUR INTER-SITES — "Domaines d'activité"
    ----------------------------------------------------------------------------
    Composant placé entre le logo et la navigation. Liste les 6 sites du
    Groupe ; les 5 sites de plateformes non encore développés apparaissent
    désactivés ("Bientôt disponible"), teinte émeraude très douce (pas grise).
 ============================================================================ */
-.site-switch{ position:relative; margin-right:0; display:none; flex:0 0 auto; }
+.site-switch{ position:relative; margin-right:0; margin-left:40px; display:none; flex:0 0 auto; }
 @media(min-width:1080px){ .site-switch{ display:block; } }
 .site-switch-btn{
   display:flex; align-items:center; gap:7px; font-family:var(--font-display); font-weight:600; font-size:12px;
@@ -398,7 +408,7 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
   position:relative; min-height:100vh; display:flex; align-items:center;
   background-size:cover; background-position:center; color:#fff; overflow:hidden;
 }
-.page-hero.short{ min-height:52vh; }
+.page-hero.short{ min-height:100vh; }
 
 /* Léger voile bleu-marine sur toute la photo (garde les couleurs de marque
    perceptibles même là où il n'y a pas de boîte de texte) */
@@ -412,6 +422,13 @@ button{ font-family:inherit; cursor:pointer; background:none; border:none; }
 .page-hero::after{
   content:''; position:absolute; top:0; left:0; right:0; height:170px;
   background:linear-gradient(180deg, rgba(6,52,82,.75) 0%, rgba(6,52,82,0) 100%);
+}
+/* Voile allégé pour les héros dont la photo est déjà claire (ex: accueil) */
+.page-hero.light-overlay::before{
+  background:linear-gradient(160deg, rgba(0,63,107,.10), rgba(6,52,82,.14));
+}
+.page-hero.light-overlay::after{
+  background:linear-gradient(180deg, rgba(6,52,82,.55) 0%, rgba(6,52,82,0) 100%);
 }
 .page-hero .hero-content{ position:relative; z-index:2; padding:150px 0 64px; width:100%; }
 
@@ -487,6 +504,13 @@ h2.section-title{ font-size:clamp(1.7rem,3.4vw,2.6rem); font-weight:800; line-he
 .card .num{ font-family:var(--font-data); font-size:13px; color:var(--emerald-dark); letter-spacing:.08em; font-weight:600; }
 .card h3{ margin-top:14px; font-size:1.15rem; }
 .card p{ margin-top:10px; color:var(--graphite); font-size:.96rem; }
+
+/* Cartes "piliers" (À propos) : bordure haute colorée, contenu resserré
+   pour un rendu en grille de 4 plus éditorial que la version précédente. */
+.pillar-card{ border-top-left-radius:0; border-top-right-radius:0; }
+.pillar-card .icon-badge{ background:var(--paper-soft); color:var(--horizon); }
+.pillar-card h3{ font-size:1.02rem; line-height:1.35; }
+.pillar-card p:not(.num){ font-size:.9rem; }
 
 /* Variante de carte avec photo en tête (utilisée pour les 9 fonctions du Hub) :
    la photo occupe le haut de la carte en pleine largeur, coins arrondis
